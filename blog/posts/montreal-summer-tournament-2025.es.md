@@ -1,4 +1,4 @@
-CAMO venció 5-4 a Sherbrooke en la semifinal con el último gol a pocos segundos del final del partido. Último encuentro contra Cornwall por el oro (o la plata).
+CAMO Subaquatique venció 5-4 a Sherbrooke en la semifinal con el último gol a pocos segundos del final del partido. Último encuentro contra Cornwall por el oro (o la plata).
 
 En la final fuimos superados por segunda vez por Cornwall 0-9, ¡pero al menos no fue 0-10! Felicitaciones a Cornwall. Gracias a Phil por la organización y a Stéphanie por arbitrar desde el borde de la piscina todo el día.
 

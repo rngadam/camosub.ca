@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Médaille d'or pour CAMO au Seaway Valley Fall Classic 2026"
-title_fr: "Médaille d'or pour CAMO au Seaway Valley Fall Classic 2026"
-title_en: "Gold Medal for CAMO at the 2026 Seaway Valley Fall Classic"
-title_es: "Medalla de oro para CAMO en el Seaway Valley Fall Classic 2026"
+title: "Médaille d'or pour CAMO Subaquatique au Seaway Valley Fall Classic 2026"
+title_fr: "Médaille d'or pour CAMO Subaquatique au Seaway Valley Fall Classic 2026"
+title_en: "Gold Medal for CAMO Subaquatique at the 2026 Seaway Valley Fall Classic"
+title_es: "Medalla de oro para CAMO Subaquatique en el Seaway Valley Fall Classic 2026"
 date: 2026-09-26 20:00:00 -0400
 lang: fr
 tags: [competition, hockey-sous-marin, camo, tournoi, cornwall, or]
@@ -12,7 +12,7 @@ image: /competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg
 
 <div class="lang-fr" markdown="1">
 
-Le samedi 26 septembre 2026, l'équipe de CAMO participait à la 15e édition annuelle du [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), tenue au [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) à [Cornwall](https://www.cornwall.ca).
+Le samedi 26 septembre 2026, l'équipe de CAMO Subaquatique participait à la 15e édition annuelle du [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), tenue au [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) à [Cornwall](https://www.cornwall.ca).
 
 Dix équipes s'étaient donné rendez-vous pour cette journée intensive de compétition.
 
@@ -30,11 +30,11 @@ En fin de deuxième période, un échappé adverse a traversé notre ligne défe
 
 La grande finale nous opposait à Tormilton, la formation combinée de Toronto et Hamilton.
 
-Au terme d'un match très serré conclu sur un pointage de 2-2 à la fin du temps réglementaire, CAMO s'est imposé en mort subite pour remporter la médaille d'or.
+Au terme d'un match très serré conclu sur un pointage de 2-2 à la fin du temps réglementaire, CAMO Subaquatique s'est imposé en mort subite pour remporter la médaille d'or.
 
-### Équipe CAMO
+### Équipe CAMO Subaquatique
 
-L'équipe CAMO était composée de :
+L'équipe CAMO Subaquatique était composée de :
 * Antoine Andrade
 * Cristian Daniel Mendez
 * David Gagné
@@ -50,8 +50,8 @@ L'équipe CAMO était composée de :
 Un grand bravo à toute l'équipe et merci aux organisateurs de Cornwall pour ce tournoi!
 
 <figure class="my-6">
-  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="L'équipe CAMO au Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
-  <figcaption class="text-sm text-gray-500 text-center mt-2">L'équipe CAMO dans le bassin et lors de la remise des médailles avec le trophée.</figcaption>
+  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="L'équipe CAMO Subaquatique au Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
+  <figcaption class="text-sm text-gray-500 text-center mt-2">L'équipe CAMO Subaquatique dans le bassin et lors de la remise des médailles avec le trophée.</figcaption>
 </figure>
 
 <figure class="my-6">
@@ -63,7 +63,7 @@ Un grand bravo à toute l'équipe et merci aux organisateurs de Cornwall pour ce
 
 <div class="lang-en" markdown="1" style="display:none;">
 
-On Saturday, September 26, 2026, the CAMO team participated in the 15th annual edition of the [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), held at the [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) in [Cornwall](https://www.cornwall.ca).
+On Saturday, September 26, 2026, the CAMO Subaquatique team participated in the 15th annual edition of the [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), held at the [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) in [Cornwall](https://www.cornwall.ca).
 
 Ten teams gathered for this intensive day of competition.
 
@@ -81,11 +81,11 @@ Late in the second half, an opponent breakaway pierced our defensive line to tie
 
 The grand final pitted us against Tormilton, the combined team from Toronto and Hamilton.
 
-Following a very tight match ending in a 2-2 tie at the end of regulation, CAMO prevailed in sudden-death overtime to take home the gold medal.
+Following a very tight match ending in a 2-2 tie at the end of regulation, CAMO Subaquatique prevailed in sudden-death overtime to take home the gold medal.
 
-### CAMO Team
+### CAMO Subaquatique Team
 
-The CAMO team was composed of:
+The CAMO Subaquatique team was composed of:
 * Antoine Andrade
 * Cristian Daniel Mendez
 * David Gagné
@@ -101,8 +101,8 @@ The CAMO team was composed of:
 A huge congratulations to the entire team and thank you to the Cornwall organizers for this wonderful tournament!
 
 <figure class="my-6">
-  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="CAMO team at the Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
-  <figcaption class="text-sm text-gray-500 text-center mt-2">The CAMO team in the pool and at the awards ceremony with the trophy.</figcaption>
+  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="CAMO Subaquatique team at the Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
+  <figcaption class="text-sm text-gray-500 text-center mt-2">The CAMO Subaquatique team in the pool and at the awards ceremony with the trophy.</figcaption>
 </figure>
 
 <figure class="my-6">
@@ -114,7 +114,7 @@ A huge congratulations to the entire team and thank you to the Cornwall organize
 
 <div class="lang-es" markdown="1" style="display:none;">
 
-El sábado 26 de septiembre de 2026, el equipo de CAMO participó en la 15.ª edición anual del [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), celebrado en el [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) en [Cornwall](https://www.cornwall.ca).
+El sábado 26 de septiembre de 2026, el equipo de CAMO Subaquatique participó en la 15.ª edición anual del [Seaway Valley Fall Classic UWH Tournament 2026](https://allevents.in/cornwall/seaway-valley-fall-classic-uwh-tournament-2026/200030683999411), celebrado en el [Cornwall Aquatic Centre](https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/swimming-and-aquatics/) en [Cornwall](https://www.cornwall.ca).
 
 Diez equipos se reunieron para esta intensa jornada de competencia.
 
@@ -132,11 +132,11 @@ Al final de la segunda mitad, una escapada rival superó nuestra línea defensiv
 
 La gran final nos enfrentó a Tormilton, el equipo combinado de Toronto y Hamilton.
 
-Tras un partido muy reñido que terminó empatado 2-2 al cierre del tiempo reglamentario, CAMO se impuso en muerte súbita para llevarse la medalla de oro.
+Tras un partido muy reñido que terminó empatado 2-2 al cierre del tiempo reglamentario, CAMO Subaquatique se impuso en muerte súbita para llevarse la medalla de oro.
 
-### Equipo CAMO
+### Equipo CAMO Subaquatique
 
-El equipo CAMO estuvo conformado por:
+El equipo CAMO Subaquatique estuvo conformado por:
 * Antoine Andrade
 * Cristian Daniel Mendez
 * David Gagné
@@ -152,8 +152,8 @@ El equipo CAMO estuvo conformado por:
 ¡Un gran reconocimiento a todo el equipo y muchas gracias a los organizadores de Cornwall por este excelente torneo!
 
 <figure class="my-6">
-  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="Equipo CAMO en el Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
-  <figcaption class="text-sm text-gray-500 text-center mt-2">El equipo CAMO en la piscina y durante la entrega de medallas con el trofeo.</figcaption>
+  <img src="/competitions/seaway-classic-2026/received_1064477036404264-COLLAGE.jpg" alt="Equipo CAMO Subaquatique en el Seaway Valley Fall Classic 2026" class="rounded-lg shadow max-w-full h-auto mx-auto">
+  <figcaption class="text-sm text-gray-500 text-center mt-2">El equipo CAMO Subaquatique en la piscina y durante la entrega de medallas con el trofeo.</figcaption>
 </figure>
 
 <figure class="my-6">

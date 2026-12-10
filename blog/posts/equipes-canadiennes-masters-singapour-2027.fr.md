@@ -32,7 +32,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 ### Alignements complets des équipes canadiennes des maîtres
 
 #### Équipe masculine des maîtres du Canada
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -42,7 +42,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Équipe féminine des maîtres du Canada
@@ -54,7 +54,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -63,4 +63,4 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 
 Comme l'a souligné la CUGA dans son annonce, le haut niveau technique, l'engagement et l'esprit sportif démontrés lors des sélections témoignent de la vitalité du programme des maîtres au Canada. Les athlètes sélectionnés recevront sous peu les détails du programme d'entraînement et des prochains camps préparatoires en vue du rendez-vous mondial d'octobre 2027.
 
-Toute la communauté de CAMO félicite chaleureusement **Richard**, **Martin** et **Karine**, ainsi que l'ensemble des joueurs et joueuses sélectionnés pour porter les couleurs du Canada à Singapour!
+Toute la communauté de CAMO Subaquatique félicite chaleureusement **Richard**, **Martin** et **Karine**, ainsi que l'ensemble des joueurs et joueuses sélectionnés pour porter les couleurs du Canada à Singapour!

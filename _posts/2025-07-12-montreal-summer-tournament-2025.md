@@ -11,7 +11,7 @@ image: https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processe
 
 <div class="lang-fr" markdown="1">
 
-CAMO 5-4 contre Sherbrooke en demi-finale avec le dernier but quelques secondes avant la fin du match. Dernier match contre Cornwall pour l'or (ou l'argent).
+CAMO Subaquatique 5-4 contre Sherbrooke en demi-finale avec le dernier but quelques secondes avant la fin du match. Dernier match contre Cornwall pour l'or (ou l'argent).
 
 En finale lessivé une deuxième fois par Cornwall 0-9 mais au moins c'était pas 0-10! Bravo Cornwall. Merci à Phil pour l'organisation et Stéphanie pour deck réf toute la journée.
 
@@ -27,7 +27,7 @@ En finale lessivé une deuxième fois par Cornwall 0-9 mais au moins c'était pa
 
 <div class="lang-en" markdown="1" style="display:none;">
 
-CAMO 5-4 against Sherbrooke in the semi-final with the last goal a few seconds before the end of the match. Last game against Cornwall for gold (or silver).
+CAMO Subaquatique 5-4 against Sherbrooke in the semi-final with the last goal a few seconds before the end of the match. Last game against Cornwall for gold (or silver).
 
 In the final, washed out a second time by Cornwall 0-9 but at least it wasn't 0-10! Congratulations Cornwall. Thanks to Phil for the organization and Stéphanie for being the deck ref all day.
 
@@ -43,7 +43,7 @@ In the final, washed out a second time by Cornwall 0-9 but at least it wasn't 0-
 
 <div class="lang-es" markdown="1" style="display:none;">
 
-CAMO venció 5-4 a Sherbrooke en la semifinal con el último gol a pocos segundos del final del partido. Último encuentro contra Cornwall por el oro (o la plata).
+CAMO Subaquatique venció 5-4 a Sherbrooke en la semifinal con el último gol a pocos segundos del final del partido. Último encuentro contra Cornwall por el oro (o la plata).
 
 En la final fuimos superados por segunda vez por Cornwall 0-9, ¡pero al menos no fue 0-10! Felicitaciones a Cornwall. Gracias a Phil por la organización y a Stéphanie por arbitrar desde el borde de la piscina todo el día.
 

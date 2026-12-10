@@ -41,6 +41,8 @@ Les précurseurs de CAMO sont les JoncNoir du collège de Maisonneuve, les Evil 
 ## Naissance officielle de CAMO (1978)
 Sous la direction de Jean Couture, le club de Rosemont adopte officiellement en 1978 le nom de CAMO dans la foulée des jeux Olympiques de Montréal. L’acronyme CAMO signifie d’ailleurs Club Aquatique Montréal Olympique qui prend racines en 1964 avec la natation et plus tard avec le water-polo.
 
+> **Note :** Bien qu'affilié au Club CAMO Montréal à ses tout débuts, le **Club CAMO Subaquatique** est depuis longtemps une organisation totalement autonome et distincte de [CAMO Natation](https://camonatation.com), [CAMO Water-polo](https://camowaterpolo.com) et [CAMO Plongeon](https://www.camoplongeon.ca).
+
 ## Standardisation et Championnats du Monde (1980-1984)
 On assiste alors à une période d’hésitation entre les deux styles. C’est la tenue successive de Championnats du monde (1980 \- Vancouver, 1982 \- Brisbane) qui progressivement convainc les adeptes de passer au bâton court. 1984 consacre définitivement cet usage avec la publication du règlement officiel de la C.M.A.S dans la foulée du Championnats du monde de Chicago.
 
@@ -96,11 +98,11 @@ En 2012, succédant au feu Club Aquatique de JFK, CAMO prend sous sa gouverne l�
 ## Affiche 2023
 ![Affiche 2023](../images/affiches/2023-affiche.jpg)
 
-## Le club CAMO aujourd'hui (Présent)
+## Le Club CAMO Subaquatique aujourd'hui (Présent)
 Au club, on y rencontre autant des joueurs de l’ancienne génération que des joueurs de l’élite canadienne qui ont marqué l’histoire du hockey au Québec, au Canada et dans le monde. Le club accueille avec fierté les joueurs de tous niveaux d’ici et d’ailleurs.
 
 ## Entraînement et niveau de jeu (Présent)
 Comme par le passé, recrues et anciens s’y entraînent pour améliorer leur niveau de jeu et gagner en expérience. Le niveau de jeu est intense, rapide et compétitif.
 
 ## Héritage et avenir (Présent)
-Réputés pour leur goût de la compétition, les membres du club CAMO se transmettent la passion du hockey de génération en génération. Le club a une très longue tradition de gagnant. Comme en témoigne son histoire, CAMO a un brillant avenir et demeure l'un des clubs de hockey subaquatique les plus renommés en Amérique du Nord.
+Réputés pour leur goût de la compétition, les membres du Club CAMO Subaquatique se transmettent la passion du hockey de génération en génération. Le club a une très longue tradition de gagnant. Comme en témoigne son histoire, CAMO Subaquatique a un brillant avenir et demeure l'un des clubs de hockey subaquatique les plus renommés en Amérique du Nord.

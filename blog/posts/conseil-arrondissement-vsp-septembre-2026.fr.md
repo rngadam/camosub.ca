@@ -1,5 +1,5 @@
 <div class="my-6 aspect-video rounded-xl overflow-hidden shadow-lg border border-gray-200">
-  <iframe class="w-full h-full" src="https://www.youtube.com/embed/aYvfaArcdis" title="CAMO subaquatique au conseil d'arrondissement de VSP du 1er septembre 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="w-full h-full" src="https://www.youtube.com/embed/aYvfaArcdis" title="CAMO Subaquatique subaquatique au conseil d'arrondissement de VSP du 1er septembre 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 <p class="text-center text-sm text-gray-600 mb-6">

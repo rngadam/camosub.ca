@@ -1,4 +1,4 @@
-CAMO 5-4 contre Sherbrooke en demi-finale avec le dernier but quelques secondes avant la fin du match. Dernier match contre Cornwall pour l'or (ou l'argent).
+CAMO Subaquatique 5-4 contre Sherbrooke en demi-finale avec le dernier but quelques secondes avant la fin du match. Dernier match contre Cornwall pour l'or (ou l'argent).
 
 En finale lessivé une deuxième fois par Cornwall 0-9 mais au moins c'était pas 0-10! Bravo Cornwall. Merci à Phil pour l'organisation et Stéphanie pour deck réf toute la journée.
 

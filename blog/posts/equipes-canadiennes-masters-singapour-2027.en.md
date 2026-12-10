@@ -32,7 +32,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 ### Full Canadian Masters National Team Rosters
 
 #### Canada Men's Masters
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -42,7 +42,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Canada Women's Masters
@@ -54,7 +54,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -63,4 +63,4 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 
 As noted by CUGA in its announcement, the skill, commitment, and sportsmanship displayed throughout the evaluation process highlight the strength of Masters underwater hockey in Canada. Selected athletes will soon receive details regarding the training plan, upcoming preparation camps, and next steps on the road to Singapore.
 
-Everyone at CAMO warmly congratulates **Richard**, **Martin**, and **Karine**, along with all selected athletes who will proudly represent Canada in October 2027!
+Everyone at CAMO Subaquatique warmly congratulates **Richard**, **Martin**, and **Karine**, along with all selected athletes who will proudly represent Canada in October 2027!

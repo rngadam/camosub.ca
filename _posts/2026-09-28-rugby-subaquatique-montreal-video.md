@@ -37,7 +37,7 @@ Si vous aimez les sports de contact, les sports d'équipe et être dans l'eau, l
 📍 **Basé à Montréal, Canada**  
 🤿 **Nouveaux joueurs et nouvelles joueuses bienvenus**
 
-Venez découvrir le rugby subaquatique avec CAMO !
+Venez découvrir le rugby subaquatique avec CAMO Subaquatique !
 
 </div>
 
@@ -68,7 +68,7 @@ If you enjoy contact sports, team sports, and being in the water, Underwater Rug
 📍 **Based in Montreal, Canada**  
 🤿 **New players are welcome**
 
-Come discover Underwater Rugby with CAMO!
+Come discover Underwater Rugby with CAMO Subaquatique!
 
 </div>
 
@@ -99,6 +99,6 @@ Si te gustan los deportes de contacto, los deportes de equipo y estar en el agua
 📍 **Con sede en Montreal, Canadá**  
 🤿 **Nuevos jugadores bienvenidos**
 
-¡Ven a descubrir el rugby subacuático con CAMO!
+¡Ven a descubrir el rugby subacuático con CAMO Subaquatique!
 
 </div>

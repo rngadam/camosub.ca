@@ -23,4 +23,4 @@ If you enjoy contact sports, team sports, and being in the water, Underwater Rug
 📍 **Based in Montreal, Canada**  
 🤿 **New players are welcome**
 
-Come discover Underwater Rugby with CAMO!
+Come discover Underwater Rugby with CAMO Subaquatique!

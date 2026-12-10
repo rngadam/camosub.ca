@@ -8,11 +8,11 @@ El hockey subacuático es un deporte completo que combina natación, apnea y est
 
 ### Resultados de los partidos de clasificación
 
-Una competencia exigente para CAMO. Estos son los resultados de los partidos de clasificación:
+Una competencia exigente para CAMO Subaquatique. Estos son los resultados de los partidos de clasificación:
 
-- **CAMO 4-3 Gatineau/Ottawa**
-- **CAMO 3-4 Sherbrooke**
-- **CAMO 0-10 Cornwall**
+- **CAMO Subaquatique 4-3 Gatineau/Ottawa**
+- **CAMO Subaquatique 3-4 Sherbrooke**
+- **CAMO Subaquatique 0-10 Cornwall**
 
 ¡Las semifinales y la final están por comenzar!
 

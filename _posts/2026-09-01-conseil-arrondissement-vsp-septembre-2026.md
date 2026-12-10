@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Intervention de CAMO au conseil d'arrondissement de VSP : l'avenir de nos installations aquatiques"
-title_fr: "Intervention de CAMO au conseil d'arrondissement de VSP : l'avenir de nos installations aquatiques"
-title_en: "CAMO's Address to the VSP Borough Council: The Future of Our Aquatic Facilities"
-title_es: "Intervención de CAMO ante el consejo del distrito de VSP: el futuro de nuestras instalaciones acuáticas"
+title: "Intervention de CAMO Subaquatique au conseil d'arrondissement de VSP : l'avenir de nos installations aquatiques"
+title_fr: "Intervention de CAMO Subaquatique au conseil d'arrondissement de VSP : l'avenir de nos installations aquatiques"
+title_en: "CAMO Subaquatique's Address to the VSP Borough Council: The Future of Our Aquatic Facilities"
+title_es: "Intervención de CAMO Subaquatique ante el consejo del distrito de VSP: el futuro de nuestras instalaciones acuáticas"
 date: 2026-09-01 19:00:00 -0400
 lang: fr
 tags: [camo, hockey-sous-marin, rugby-subaquatique, vsp, piscine-joseph-charbonneau, infrastructures, montreal]
@@ -13,7 +13,7 @@ image: https://img.youtube.com/vi/aYvfaArcdis/maxresdefault.jpg
 <div class="lang-fr" markdown="1">
 
 <div class="my-6 aspect-video rounded-xl overflow-hidden shadow-lg border border-gray-200">
-  <iframe class="w-full h-full" src="https://www.youtube.com/embed/aYvfaArcdis" title="CAMO subaquatique au conseil d'arrondissement de VSP du 1er septembre 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="w-full h-full" src="https://www.youtube.com/embed/aYvfaArcdis" title="CAMO Subaquatique subaquatique au conseil d'arrondissement de VSP du 1er septembre 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 <p class="text-center text-sm text-gray-600 mb-6">

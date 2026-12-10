@@ -35,8 +35,8 @@ python3 scripts/add_event.py \
   --location-city "Montréal" \
   --location-province "QC" \
   --location-postal-code "H2M 2E7" \
-  --organizers-fr "Club CAMO Hockey Sous-Marin & Stéphanie Lagacé" \
-  --organizers-en "CAMO Underwater Hockey & Stéphanie Lagacé" \
+  --organizers-fr "Club CAMO Subaquatique & Stéphanie Lagacé" \
+  --organizers-en "Club CAMO Subaquatique & Stéphanie Lagacé" \
   --description-fr "Description complète en français..." \
   --description-en "English full description..." \
   --program-title-fr "Ce qui est inclus pour les équipes et athlètes :" \

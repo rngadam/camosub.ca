@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Médaille d'argent pour CAMO au 44ᵉ tournoi annuel de Guelph"
-title_fr: "Médaille d'argent pour CAMO au 44ᵉ tournoi annuel de Guelph"
-title_en: "Silver Medal for CAMO at the 44th Annual Guelph Tournament"
-title_es: "Medalla de plata para CAMO en el 44.º torneo anual de Guelph"
+title: "Médaille d'argent pour CAMO Subaquatique au 44ᵉ tournoi annuel de Guelph"
+title_fr: "Médaille d'argent pour CAMO Subaquatique au 44ᵉ tournoi annuel de Guelph"
+title_en: "Silver Medal for CAMO Subaquatique at the 44th Annual Guelph Tournament"
+title_es: "Medalla de plata para CAMO Subaquatique en el 44.º torneo anual de Guelph"
 date: 2026-03-22 20:00:00 -0400
 lang: fr
 tags: [competition, hockey-sous-marin, camo, tournoi, guelph, argent]

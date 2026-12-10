@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Trois athlètes de CAMO sélectionnés au sein des équipes canadiennes des maîtres pour Singapour 2027"
-title_fr: "Trois athlètes de CAMO sélectionnés au sein des équipes canadiennes des maîtres pour Singapour 2027"
-title_en: "Three CAMO Athletes Selected to Team Canada Masters for Singapore 2027"
-title_es: "Tres atletas de CAMO seleccionados para las selecciones canadienses Máster rumbo a Singapur 2027"
+title: "Trois athlètes de CAMO Subaquatique sélectionnés au sein des équipes canadiennes des maîtres pour Singapour 2027"
+title_fr: "Trois athlètes de CAMO Subaquatique sélectionnés au sein des équipes canadiennes des maîtres pour Singapour 2027"
+title_en: "Three CAMO Subaquatique Athletes Selected to Team Canada Masters for Singapore 2027"
+title_es: "Tres atletas de CAMO Subaquatique seleccionados para las selecciones canadienses Máster rumbo a Singapur 2027"
 date: 2026-12-07 20:00:00 -0500
 lang: fr
 tags: [competition, hockey-sous-marin, camo, cuga, equipe-canada, masters, singapour-2027]
@@ -46,7 +46,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 ### Alignements complets des équipes canadiennes des maîtres
 
 #### Équipe masculine des maîtres du Canada
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -56,7 +56,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Équipe féminine des maîtres du Canada
@@ -68,7 +68,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -77,7 +77,7 @@ Le club **CAMO Subaquatique** de Montréal est extrêmement fier de compter **tr
 
 Comme l'a souligné la CUGA dans son annonce, le haut niveau technique, l'engagement et l'esprit sportif démontrés lors des sélections témoignent de la vitalité du programme des maîtres au Canada. Les athlètes sélectionnés recevront sous peu les détails du programme d'entraînement et des prochains camps préparatoires en vue du rendez-vous mondial d'octobre 2027.
 
-Toute la communauté de CAMO félicite chaleureusement **Richard**, **Martin** et **Karine**, ainsi que l'ensemble des joueurs et joueuses sélectionnés pour porter les couleurs du Canada à Singapour!
+Toute la communauté de CAMO Subaquatique félicite chaleureusement **Richard**, **Martin** et **Karine**, ainsi que l'ensemble des joueurs et joueuses sélectionnés pour porter les couleurs du Canada à Singapour!
 
 </div>
 
@@ -117,7 +117,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 ### Full Canadian Masters National Team Rosters
 
 #### Canada Men's Masters
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -127,7 +127,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Canada Women's Masters
@@ -139,7 +139,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -148,7 +148,7 @@ Montreal's **CAMO Subaquatique** club is immensely proud to have **three of its 
 
 As noted by CUGA in its announcement, the skill, commitment, and sportsmanship displayed throughout the evaluation process highlight the strength of Masters underwater hockey in Canada. Selected athletes will soon receive details regarding the training plan, upcoming preparation camps, and next steps on the road to Singapore.
 
-Everyone at CAMO warmly congratulates **Richard**, **Martin**, and **Karine**, along with all selected athletes who will proudly represent Canada in October 2027!
+Everyone at CAMO Subaquatique warmly congratulates **Richard**, **Martin**, and **Karine**, along with all selected athletes who will proudly represent Canada in October 2027!
 
 </div>
 
@@ -188,7 +188,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 ### Nóminas completas de las selecciones canadienses Máster
 
 #### Selección Masculina Máster de Canadá
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -198,7 +198,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Selección Femenina Máster de Canadá
@@ -210,7 +210,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -219,6 +219,6 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 
 Como destacó la CUGA en su anuncio, el nivel técnico, el compromiso y el espíritu deportivo demostrados durante las evaluaciones reflejan la solidez del hockey subacuático Máster en Canadá. Los atletas seleccionados recibirán próximamente los detalles sobre el plan de entrenamiento y los próximos campamentos preparatorios rumbo a octubre de 2027.
 
-¡Toda la comunidad de CAMO felicita calurosamente a **Richard**, **Martin** y **Karine**, así como a todos los jugadores y jugadoras seleccionados para representar con orgullo a Canadá en Singapur!
+¡Toda la comunidad de CAMO Subaquatique felicita calurosamente a **Richard**, **Martin** y **Karine**, así como a todos los jugadores y jugadoras seleccionados para representar con orgullo a Canadá en Singapur!
 
 </div>

@@ -41,6 +41,8 @@ The precursors to CAMO were the JoncNoir from Maisonneuve College, the Evil Shar
 ## Official Birth of CAMO (1978)
 Under the direction of Jean Couture, the Rosemont club officially adopted the name CAMO in 1978, following the Montreal Olympics. The acronym CAMO stands for Club Aquatique Montréal Olympique, which originated in 1964 with swimming and later with water polo.
 
+> **Note:** Although originally affiliated with Club CAMO Montréal in its early days, **Club CAMO Subaquatique** has long been a completely autonomous organization separate from [CAMO Natation](https://camonatation.com), [CAMO Water-polo](https://camowaterpolo.com), and [CAMO Plongeon](https://www.camoplongeon.ca).
+
 ## Standardization and World Championships (1980-1984)
 This period saw hesitation between the two styles. The successive World Championships (1980 - Vancouver, 1982 - Brisbane) gradually convinced players to switch to the short stick. 1984 definitively enshrined this practice with the publication of the official C.M.A.S. rules following the Chicago World Championships.
 
@@ -100,11 +102,11 @@ In 2012, succeeding the late JFK Aquatic Club, CAMO took over the organization o
 ## 2023 Poster
 ![2023 Poster](../images/affiches/2023-affiche.jpg)
 
-## The CAMO Club Today (Present)
+## Club CAMO Subaquatique Today (Present)
 At the club, one can find players from the older generation as well as elite Canadian players who have marked the history of hockey in Quebec, Canada, and around the world. The club proudly welcomes players of all levels, from here and elsewhere.
 
 ## Training and Level of Play (Present)
 As in the past, rookies and veterans train together to improve their game and gain experience. The level of play is intense, fast, and competitive.
 
 ## Legacy and Future (Present)
-Renowned for their competitive spirit, CAMO club members pass on their passion for hockey from generation to generation. The club has a very long tradition of winning. As its history attests, CAMO has a bright future and remains one of the most renowned underwater hockey clubs in North America.
+Renowned for their competitive spirit, Club CAMO Subaquatique members pass on their passion for hockey from generation to generation. The club has a very long tradition of winning. As its history attests, CAMO Subaquatique has a bright future and remains one of the most renowned underwater hockey clubs in North America.

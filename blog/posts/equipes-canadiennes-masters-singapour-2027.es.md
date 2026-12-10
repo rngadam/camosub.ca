@@ -32,7 +32,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 ### Nóminas completas de las selecciones canadienses Máster
 
 #### Selección Masculina Máster de Canadá
-* **Richard Andrade (CAMO)**
+* **Richard Andrade (CAMO Subaquatique)**
 * Eric Cardinal
 * Jordan Fryers
 * Adam Guindon
@@ -42,7 +42,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 * Kyle Pepper
 * Malcolm Phillips
 * Jean-Sébastien Savard
-* **Martin Tanguay (CAMO)**
+* **Martin Tanguay (CAMO Subaquatique)**
 * Andrew Westbrook
 
 #### Selección Femenina Máster de Canadá
@@ -54,7 +54,7 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 * Vanessa Sliwinsky
 * Véronique Séguin
 * Julie Mesman
-* **Karine Desautels (CAMO)**
+* **Karine Desautels (CAMO Subaquatique)**
 * Cathie Pearson
 * Anne-Marie Lavigne
 * Caroline Vanier
@@ -63,4 +63,4 @@ El club **CAMO Subaquatique** de Montreal se enorgullece enormemente de contar c
 
 Como destacó la CUGA en su anuncio, el nivel técnico, el compromiso y el espíritu deportivo demostrados durante las evaluaciones reflejan la solidez del hockey subacuático Máster en Canadá. Los atletas seleccionados recibirán próximamente los detalles sobre el plan de entrenamiento y los próximos campamentos preparatorios rumbo a octubre de 2027.
 
-¡Toda la comunidad de CAMO felicita calurosamente a **Richard**, **Martin** y **Karine**, así como a todos los jugadores y jugadoras seleccionados para representar con orgullo a Canadá en Singapur!
+¡Toda la comunidad de CAMO Subaquatique felicita calurosamente a **Richard**, **Martin** y **Karine**, así como a todos los jugadores y jugadoras seleccionados para representar con orgullo a Canadá en Singapur!

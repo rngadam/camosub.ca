@@ -23,4 +23,4 @@ Si vous aimez les sports de contact, les sports d'équipe et être dans l'eau, l
 📍 **Basé à Montréal, Canada**  
 🤿 **Nouveaux joueurs et nouvelles joueuses bienvenus**
 
-Venez découvrir le rugby subaquatique avec CAMO !
+Venez découvrir le rugby subaquatique avec CAMO Subaquatique !

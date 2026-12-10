@@ -21,11 +21,11 @@ Le hockey subaquatique est un sport complet qui allie natation, apnée et strat�
 
 ### Résultats des matchs de classement
 
-Une compétition difficile pour CAMO. Voici les résultats des matchs de classement :
+Une compétition difficile pour CAMO Subaquatique. Voici les résultats des matchs de classement :
 
-- **CAMO 4-3 Gatineau/Ottawa**
-- **CAMO 3-4 Sherbrooke**
-- **CAMO 0-10 Cornwall**
+- **CAMO Subaquatique 4-3 Gatineau/Ottawa**
+- **CAMO Subaquatique 3-4 Sherbrooke**
+- **CAMO Subaquatique 0-10 Cornwall**
 
 Les demi-finales et la finale sont à venir!
 
@@ -57,11 +57,11 @@ Underwater hockey is a complete sport that combines swimming, freediving, and te
 
 ### Ranking Matches Results
 
-A tough competition for CAMO. Here are the results of the ranking matches:
+A tough competition for CAMO Subaquatique. Here are the results of the ranking matches:
 
-- **CAMO 4-3 Gatineau/Ottawa**
-- **CAMO 3-4 Sherbrooke**
-- **CAMO 0-10 Cornwall**
+- **CAMO Subaquatique 4-3 Gatineau/Ottawa**
+- **CAMO Subaquatique 3-4 Sherbrooke**
+- **CAMO Subaquatique 0-10 Cornwall**
 
 The semi-finals and the final are yet to come!
 
@@ -93,11 +93,11 @@ El hockey subacuático es un deporte completo que combina natación, apnea y est
 
 ### Resultados de los partidos de clasificación
 
-Una competencia exigente para CAMO. Estos son los resultados de los partidos de clasificación:
+Una competencia exigente para CAMO Subaquatique. Estos son los resultados de los partidos de clasificación:
 
-- **CAMO 4-3 Gatineau/Ottawa**
-- **CAMO 3-4 Sherbrooke**
-- **CAMO 0-10 Cornwall**
+- **CAMO Subaquatique 4-3 Gatineau/Ottawa**
+- **CAMO Subaquatique 3-4 Sherbrooke**
+- **CAMO Subaquatique 0-10 Cornwall**
 
 ¡Las semifinales y la final están por comenzar!
 

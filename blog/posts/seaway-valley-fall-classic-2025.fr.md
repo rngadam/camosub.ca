@@ -1,7 +1,7 @@
-Félicitations au club CAMO qui a remporté la médaille d'or au 14e tournoi annuel de hockey subaquatique Seaway Valley Fall Classic, qui s'est déroulé au Centre aquatique de Cornwall le 20 septembre 2025.
+Félicitations au Club CAMO Subaquatique qui a remporté la médaille d'or au 14e tournoi annuel de hockey subaquatique Seaway Valley Fall Classic, qui s'est déroulé au Centre aquatique de Cornwall le 20 septembre 2025.
 L'équipe a triomphé en accumulant le plus de points, ce qui lui a permis de remporter les médailles d'or et de faire graver son nom sur la coupe Ron MacDonald.
 Merci au club de Cornwall d'avoir organisé cet événement et d'avoir divisé ses joueurs en deux équipes pour offrir une compétition passionnante. Le club de Cornwall a été fondé en 1969 par Ron MacDonald, et il joue de façon compétitive partout dans le monde.
-L'équipe CAMO est composée de:
+L'équipe CAMO Subaquatique est composée de:
  * Antoine Andrade
  * David Gagné
  * Guillaume Lacerte
@@ -11,12 +11,12 @@ L'équipe CAMO est composée de:
  * Richard Andrade
  * Robin Duquette
  * Yvonnick Le Clainche
-Résultats des matchs de l'équipe CAMO
- * 9h00 : Nautilus 3 - 3 CAMO (Match nul)
- * 11h30 : Go Fish 1 - 3 CAMO (Victoire)
- * 13h30 : Trash Kits 2 - 7 CAMO (Victoire)
- * 15h30 : CAMO 2 - 0 Raccoon Jerkey (Victoire)
- * 16h30 : CAMO 4 - 3 Deep Divers (Victoire)
+Résultats des matchs de l'équipe CAMO Subaquatique
+ * 9h00 : Nautilus 3 - 3 CAMO Subaquatique (Match nul)
+ * 11h30 : Go Fish 1 - 3 CAMO Subaquatique (Victoire)
+ * 13h30 : Trash Kits 2 - 7 CAMO Subaquatique (Victoire)
+ * 15h30 : CAMO Subaquatique 2 - 0 Raccoon Jerkey (Victoire)
+ * 16h30 : CAMO Subaquatique 4 - 3 Deep Divers (Victoire)
 
 <figure>
   <picture>

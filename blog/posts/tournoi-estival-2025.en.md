@@ -8,11 +8,11 @@ Underwater hockey is a complete sport that combines swimming, freediving, and te
 
 ### Ranking Matches Results
 
-A tough competition for CAMO. Here are the results of the ranking matches:
+A tough competition for CAMO Subaquatique. Here are the results of the ranking matches:
 
-- **CAMO 4-3 Gatineau/Ottawa**
-- **CAMO 3-4 Sherbrooke**
-- **CAMO 0-10 Cornwall**
+- **CAMO Subaquatique 4-3 Gatineau/Ottawa**
+- **CAMO Subaquatique 3-4 Sherbrooke**
+- **CAMO Subaquatique 0-10 Cornwall**
 
 The semi-finals and the final are yet to come!
 

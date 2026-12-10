@@ -11,7 +11,7 @@ Cette compétence permet de publier rapidement et sans erreur un nouvel article 
 
 ### Étape 1 : Récupérer les informations nécessaires
 Avant de commencer, identifier :
-1. **Titre (FR & EN)** : Ex. `Médaille d'or pour CAMO au Seaway Valley Fall Classic 2026` / `Gold Medal for CAMO at the 2026 Seaway Valley Fall Classic`.
+1. **Titre (FR & EN)** : Ex. `Médaille d'or pour CAMO Subaquatique au Seaway Valley Fall Classic 2026` / `Gold Medal for CAMO Subaquatique at the 2026 Seaway Valley Fall Classic`. *(Toujours utiliser « CAMO Subaquatique » plutôt que simplement « CAMO », car Club CAMO Montréal est une organisation autonome distincte.)*
 2. **Date de publication** : Date de l'événement ou date du jour au format `AAAA-MM-JJ`.
 3. **Identifiant URL (slug)** : Ex. `seaway-valley-fall-classic-2026`, `tournoi-guelph-2026`.
 4. **Tags** : Liste de mots-clés pertinents (ex. `competition,hockey-sous-marin,camo,tournoi,guelph,argent`).

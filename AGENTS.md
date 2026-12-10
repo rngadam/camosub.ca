@@ -136,3 +136,6 @@ Consultez `.agents/skills/manage-events/SKILL.md` pour toutes les options.
    * Pour exécuter des scripts Python nécessitant des dépendances, utilisez toujours `.venv/bin/python3`.
    * Pour le traitement d'images sans dépendre du démon Nix, ImageMagick est disponible localement via `/opt/homebrew/bin/magick`.
    * Si une commande Nix doit être exécutée (`nix run`), elle nécessite `BypassSandbox: true` pour accéder au socket du démon Nix `/nix/var/nix/daemon-socket/socket`.
+5. **Nommage officiel du club :**
+   * Toujours utiliser systématiquement **CAMO Subaquatique** (ou **Club CAMO Subaquatique**) plutôt que simplement « CAMO » dans tous les textes, titres, articles de blogue et événements.
+   * **Club CAMO Montréal** est une entité et une organisation autonome distincte (affiliée seulement aux tout débuts). Les autres disciplines aquatiques indépendantes sont [CAMO Natation](https://camonatation.com), [CAMO Water-polo](https://camowaterpolo.com) et [CAMO Plongeon](https://www.camoplongeon.ca).

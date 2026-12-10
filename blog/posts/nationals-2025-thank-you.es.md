@@ -4,6 +4,6 @@ El objetivo de Pierre Larose del club [GO-HSA](http://go-hsa.ca) era ofrecer una
 
 Sin la organización excepcional de [GO-HSA](http://go-hsa.ca), no habría sido posible presenciar el extraordinario partido entre Toronto y Montreal. Este evento puso verdaderamente en valor el espíritu y el talento del hockey subacuático canadiense.
 
-¡Felicitaciones al equipo CAMO por haber ganado la medalla de plata en estos campeonatos!
+¡Felicitaciones al equipo CAMO Subaquatique por haber ganado la medalla de plata en estos campeonatos!
 
 Estamos profundamente agradecidos por el arduo trabajo, la pasión y el compromiso que hicieron de este torneo un momento memorable para todos los participantes y espectadores.
