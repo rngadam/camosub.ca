@@ -33,7 +33,7 @@
         "Maniement de la rondelle (hockey) et du ballon (rugby)",
         "Stratégies de jeu et parties amicales"
       ],
-      "notes": "La piscine Joseph-Charbonneau est rouverte ! Les entraînements réguliers de hockey subaquatique et rugby subaquatique reprennent selon l’horaire habituel.",
+      "notes": "Ouvert à tous les niveaux. Savoir nager confortablement est un prérequis. Équipement de base (palmes, masque, tuba, crosse, palet, bonnet) peut être prêté sur demande.",
       "url": "mailto:info@camosub.ca"
     },
     "en": {
@@ -49,7 +49,7 @@
         "Puck handling (hockey) and ball handling (rugby)",
         "Game strategies and friendly matches"
       ],
-      "notes": "Joseph-Charbonneau pool is reopened! Regular practices for underwater hockey and underwater rugby have resumed on normal schedule.",
+      "notes": "Open to all levels. Ability to swim comfortably is a prerequisite. Basic equipment (fins, mask, snorkel, stick, puck, cap) can be lent upon request.",
       "url": "mailto:info@camosub.ca"
     },
     "image": null,
@@ -66,77 +66,8 @@
         "Manejo del disco (hockey) y manejo del balón (rugby)",
         "Estrategias de juego y partidos amistosos"
       ],
-      "notes": "¡La piscina Joseph-Charbonneau está reabierta! Los entrenamientos regulares de hockey subacuático y rugby subacuático se han reanudado en el horario habitual.",
+      "notes": "Abierto a todos los niveles. Saber nadar cómodamente es un requisito previo. El equipo básico (aletas, máscara, tubo, palo, disco, gorro) se puede prestar bajo solicitud.",
       "url": "mailto:info@camosub.ca"
-    }
-  },
-  {
-    "id": "montreal-tournament-2026",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-22",
-    "time": {
-      "fr": "Du samedi 21 novembre à 8 h 00 au dimanche 22 novembre à 17 h 00",
-      "en": "Saturday, Nov 21 at 8:00 AM to Sunday, Nov 22 at 5:00 PM"
-    },
-    "recurrence": null,
-    "firstEventStartDate": null,
-    "location": {
-      "name": "Complexe sportif Claude-Robillard",
-      "address": "1000, avenue Émile-Journault",
-      "city": "Montréal",
-      "province": "QC",
-      "postalCode": "H2M 2E7",
-      "country": "Canada",
-      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Complexe+sportif+Claude-Robillard%2C+1000+avenue+%C3%89mile-Journault%2C+Montr%C3%A9al%2C+QC+H2M+2E7"
-    },
-    "fr": {
-      "title": "Tournoi de Montréal 2026",
-      "dateDisplay": "21 et 22 novembre 2026",
-      "time": "Du samedi 21 novembre à 8 h 00 au dimanche 22 novembre à 17 h 00",
-      "organizers": "Club CAMO Hockey Sous-Marin & Stéphanie Lagacé",
-      "description": "Après deux ans d'absence en raison des travaux à la piscine, le club CAMO est fier de présenter le grand retour du Tournoi de Montréal ! Attendez-vous à retrouver tout ce qui fait de ce rendez-vous un classique de haut calibre.",
-      "programTitle": "Ce qui est inclus pour les équipes et athlètes :",
-      "programDetails": [
-        "Arbitres de table fournis",
-        "Arbitres dans l'eau au moins partiellement fournis",
-        "Table de massage pour les participants",
-        "Nourriture offerte sur place pour les participants"
-      ],
-      "details": null,
-      "url": "https://www.facebook.com/events/1120906390614793"
-    },
-    "en": {
-      "title": "Montréal Tournament 2026",
-      "dateDisplay": "November 21–22, 2026",
-      "time": "Saturday, Nov 21 at 8:00 AM to Sunday, Nov 22 at 5:00 PM",
-      "organizers": "CAMO Underwater Hockey & Stéphanie Lagacé",
-      "description": "We're back after a two-year hiatus due to pool renovations! The CAMO club is proud to present the 2026 Montreal Tournament on November 21st and 22nd. Expect to rediscover what makes this event a top-tier classic:",
-      "programTitle": "Participant perks:",
-      "programDetails": [
-        "Deck refs fully provided",
-        "Water refs at least partially provided",
-        "Massage tables for participants",
-        "Food provided for participants"
-      ],
-      "details": null,
-      "url": "https://www.facebook.com/events/1120906390614793"
-    },
-    "image": null,
-    "es": {
-      "title": "Torneo de Montreal 2026",
-      "dateDisplay": "21 y 22 de noviembre de 2026",
-      "time": "Sábado, 21 nov a las 8:00 AM hasta el domingo, 22 nov a las 5:00 PM",
-      "organizers": "CAMO Hockey Subacuático & Stéphanie Lagacé",
-      "description": "¡Regresamos después de una pausa de dos años debido a renovaciones de la piscina! El club CAMO se enorgullece en presentar el Torneo de Montreal 2026 el 21 y 22 de noviembre. Esperamos redescubrir lo que hace de este evento un clásico de primer nivel:",
-      "programTitle": "Ventajas para los participantes:",
-      "programDetails": [
-        "Árbitros de piscina proporcionados en su totalidad",
-        "Árbitros acuáticos proporcionados al menos parcialmente",
-        "Mesas de masaje para los participantes",
-        "Comida proporcionada para los participantes"
-      ],
-      "details": null,
-      "url": "https://www.facebook.com/events/1120906390614793"
     }
   }
 ]
