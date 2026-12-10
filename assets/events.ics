@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Le club CAMO est fier de vous annoncer la quatrième édition de son tournoi estival. Celui-ci aura lieu au parc Jean-Drapeau le 12 juillet. Les équipes intéressées doivent noter que le nombre de places est limité\, il est donc recommandé de réserver rapidement.
+DESCRIPTION:Le Club CAMO Subaquatique est fier de vous annoncer la quatrième édition de son tournoi estival. Celui-ci aura lieu au parc Jean-Drapeau le 12 juillet. Les équipes intéressées doivent noter que le nombre de places est limité\, il est donc recommandé de réserver rapidement.
 DTEND:20250712T230000Z
 LOCATION:Parc Jean-Drapeau\, Île Sainte-Hélène\, Montréal\, QC\, H3C 1A9\, Canada
 DTSTART:20250712T170000Z
@@ -13,7 +13,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250613
 DTEND;VALUE=DATE:20250616
-DESCRIPTION:Le Club CAMO est ravi de supporter nos athlètes qui participeront aux Championnats Canadiens de Hockey Subaquatique 2025 à Gatineau! Venez encourager les meilleures équipes du pays.
+DESCRIPTION:Le Club CAMO Subaquatique est ravi de supporter nos athlètes qui participeront aux Championnats Canadiens de Hockey Subaquatique 2025 à Gatineau! Venez encourager les meilleures équipes du pays.
 LOCATION:Centre Sportif de Gatineau\, 850 Bd de la Gappe\, Gatineau\, QC\, J8T 7T7\, Canada
 SUMMARY:Championnats Canadiens de Hockey Subaquatique 2025
 UID:canadians-2025@camosub.ca
