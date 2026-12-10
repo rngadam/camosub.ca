@@ -4,7 +4,7 @@
       "uwh_nationals_2025": {
         "en": "UWH Nationals 2025",
         "fr": "Nationaux HSA 2025",
-        "es": "UWH Nationals 2025"
+        "es": "Nacionales HSA 2025"
       },
       "camo": {
         "en": "CAMO",
@@ -24,17 +24,17 @@
       "or": {
         "en": "Gold",
         "fr": "Or",
-        "es": "Gold"
+        "es": "Oro"
       },
       "competition": {
         "en": "Competition",
         "fr": "Compétition",
-        "es": "Competition"
+        "es": "Competencia"
       },
       "hockey-sous-marin": {
         "en": "Underwater Hockey",
         "fr": "Hockey subaquatique",
-        "es": "Underwater Hockey"
+        "es": "Hockey subacuático"
       },
       "montreal": {
         "en": "Montreal",
@@ -49,12 +49,12 @@
       "argent": {
         "en": "Silver",
         "fr": "Argent",
-        "es": "Silver"
+        "es": "Plata"
       },
       "rugby-subaquatique": {
         "en": "Underwater Rugby",
         "fr": "Rugby subaquatique",
-        "es": "Underwater Rugby"
+        "es": "Rugby subacuático"
       },
       "vsp": {
         "en": "VSP",
@@ -64,12 +64,12 @@
       "piscine-joseph-charbonneau": {
         "en": "Joseph-Charbonneau Pool",
         "fr": "Piscine Joseph-Charbonneau",
-        "es": "Joseph-Charbonneau Pool"
+        "es": "Piscina Joseph-Charbonneau"
       },
       "infrastructures": {
         "en": "Infrastructure",
         "fr": "Infrastructures",
-        "es": "Infrastructure"
+        "es": "Infraestructuras"
       },
       "video": {
         "en": "Video",
@@ -77,19 +77,29 @@
         "es": "Video"
       },
       "annonce": {
-        "en": "Annonce",
+        "en": "Announcement",
         "fr": "Annonce",
-        "es": "Annonce"
+        "es": "Anuncio"
       },
       "informations": {
-        "en": "Informations",
+        "en": "Information",
         "fr": "Informations",
-        "es": "Informations"
+        "es": "Información"
       },
       "piscine": {
-        "en": "Piscine",
+        "en": "Pool",
         "fr": "Piscine",
-        "es": "Piscine"
+        "es": "Piscina"
+      },
+      "nouvelles": {
+        "en": "News",
+        "fr": "Nouvelles",
+        "es": "Noticias"
+      },
+      "entrainement": {
+        "en": "Training",
+        "fr": "Entraînement",
+        "es": "Entrenamiento"
       },
       "cuga": {
         "en": "CUGA",
@@ -194,7 +204,7 @@
       },
       "es": {
         "title": "Incendio en la escuela Joseph-Charbonneau: Cierre de la piscina y actualización de entrenamientos",
-        "excerpt": "El 20 de octubre de 2026, se produjo un incendio en la escuela Joseph-Charbonneau. A raíz de este incidente, la piscina está cerrada por tiempo indefinido. Hasta nuevo aviso, las prácticas de hockey subaquático y rugb...",
+        "excerpt": "El 20 de octubre de 2026, se produjo un incendio en la escuela Joseph-Charbonneau. A raíz de este incidente, la piscina está cerrada por tiempo indefinido. Hasta nuevo aviso, las prácticas de hockey subacuático y rugb...",
         "content_md": "blog/posts/incendie-piscine-joseph-charbonneau-2026.es.md"
       }
     },
@@ -220,9 +230,9 @@
       },
       "url": "/blog/rugby-subaquatique-montreal-video.html",
       "es": {
-        "title": "UNDERWATER RUGBY 🤿 | This Is What Rugby Looks Like Underwater - Montreal",
+        "title": "RUGBY SUBACUÁTICO 🤿 | Así se ve el rugby bajo el agua en Montreal",
         "content_md": "blog/posts/rugby-subaquatique-montreal-video.es.md",
-        "excerpt": "Ever wondered what underwater rugby actually looks like? Watch a video preview of the moves, techniques, and teamwork of CAMO in Montreal."
+        "excerpt": "¿Alguna vez te has preguntado cómo se ve realmente el rugby bajo el agua? Descubre en video los movimientos, técnicas y el espíritu de equipo de CAMO en Montreal."
       }
     },
     {
@@ -249,9 +259,9 @@
       },
       "url": "/blog/seaway-valley-fall-classic-2026.html",
       "es": {
-        "title": "Gold Medal for CAMO at the 2026 Seaway Valley Fall Classic",
+        "title": "Medalla de oro para CAMO en el Seaway Valley Fall Classic 2026",
         "content_md": "blog/posts/seaway-valley-fall-classic-2026.es.md",
-        "excerpt": "The CAMO team competed at the 15th annual Seaway Valley Fall Classic in Cornwall. Following a tough semi-final and thrilling overtime final, CAMO clinched the gold medal!"
+        "excerpt": "El equipo CAMO participó en la 15.ª edición anual del Seaway Valley Fall Classic en Cornwall. Tras una exigente semifinal y una emocionante final en tiempo extra, ¡CAMO se llevó el oro!"
       }
     },
     {
@@ -279,9 +289,9 @@
       },
       "url": "/blog/conseil-arrondissement-vsp-septembre-2026.html",
       "es": {
-        "title": "CAMO's Address to the VSP Borough Council: The Future of Our Aquatic Facilities",
+        "title": "Intervención de CAMO ante el consejo del distrito de VSP: el futuro de nuestras instalaciones acuáticas",
         "content_md": "blog/posts/conseil-arrondissement-vsp-septembre-2026.es.md",
-        "excerpt": "CAMO Club's address during the public question period of the VSP Borough Council regarding the future and maintenance of local aquatic facilities."
+        "excerpt": "Intervención del Club CAMO durante el periodo de preguntas ciudadanas del consejo del distrito de Villeray–Saint-Michel–Parc-Extension sobre el futuro y el mantenimiento de las instalaciones acuáticas."
       }
     },
     {
@@ -308,9 +318,9 @@
       },
       "url": "/blog/tournoi-estival-montreal-2026.html",
       "es": {
-        "title": "Recap: Montreal Summer Torneo 2026",
+        "title": "Resumen: Torneo de Verano de Montreal 2026",
         "content_md": "blog/posts/tournoi-estival-montreal-2026.es.md",
-        "excerpt": "Recap of the 2026 Montreal Underwater Hockey Summer Torneo at the Jean-Drapeau Park pool: an exciting day of competition and sportsmanship."
+        "excerpt": "Resumen de la edición 2026 del Torneo de Verano de Hockey Subacuático de Montreal en la piscina del parque Jean-Drapeau: una gran jornada de competencia y compañerismo."
       }
     },
     {
@@ -337,9 +347,9 @@
       },
       "url": "/blog/tournoi-guelph-2026.html",
       "es": {
-        "title": "Silver Medal for CAMO at the 44th Annual Guelph Torneo",
+        "title": "Medalla de plata para CAMO en el 44.º torneo anual de Guelph",
         "content_md": "blog/posts/tournoi-guelph-2026.es.md",
-        "excerpt": "Great run for CAMO at the 44th Annual Guelph Torneo: the team brought home the silver medal after exciting matches against top competition."
+        "excerpt": "Gran actuación de CAMO en el 44.º torneo anual de Guelph: el equipo obtuvo la medalla de plata tras emocionantes partidos frente a rivales de alto nivel."
       }
     },
     {
@@ -358,9 +368,9 @@
       },
       "url": "/blog/seaway-valley-fall-classic-2025.html",
       "es": {
-        "title": "CAMO wins gold at the 2025 Seaway Valley Fall Classic",
+        "title": "CAMO gana el oro en el Seaway Valley Fall Classic 2025",
         "content_md": "blog/posts/seaway-valley-fall-classic-2025.es.md",
-        "excerpt": "CAMO shines by capturing the gold medal at the 14th edition of the Seaway Valley Fall Classic in Cornwall."
+        "excerpt": "CAMO brilla al conquistar la medalla de oro en la 14.ª edición del torneo Seaway Valley Fall Classic en Cornwall."
       }
     },
     {
@@ -379,9 +389,9 @@
       },
       "url": "/blog/montreal-summer-tournament-2025.html",
       "es": {
-        "title": "Montreal Summer Torneo Semi-Final and Final",
+        "title": "Semifinal y final del Torneo de Verano de Montreal",
         "content_md": "blog/posts/montreal-summer-tournament-2025.es.md",
-        "excerpt": "Thrilling 5-4 semi-final against Sherbrooke and grand final against Cornwall at the Montreal Underwater Hockey Summer Torneo."
+        "excerpt": "Emocionante semifinal 5-4 contra Sherbrooke y gran final contra Cornwall en el Torneo de Verano de Hockey Subacuático de Montreal."
       }
     },
     {
@@ -402,9 +412,9 @@
       },
       "url": "/blog/tournoi-estival-2025.html",
       "es": {
-        "title": "Montreal Summer Torneo - It's today!",
-        "content": "Fans of unusual sports and thrills, get your swimsuits ready! The long-awaited Montreal Underwater Hockey Summer Tournament is happening **today**. The competition is fierce and the show, unforgettable.\n\n### A day of intense competition\n\nStarting at **12:30 PM**, teams are competing in the depths of the magnificent **Parc Jean-Drapeau swimming pool**. Whether you're a seasoned player or simply curious to discover this fascinating sport, the tournament promises moments of pure adrenaline until the grand final at **6:45 PM**.\n\nUnderwater hockey is a complete sport that combines swimming, freediving, and team strategy. It's a unique opportunity to see athletes push their limits in an extraordinary environment.\n\n### Ranking Matches Results\n\nA tough competition for CAMO. Here are the results of the ranking matches:\n\n- **CAMO 4-3 Gatineau/Ottawa**\n- **CAMO 3-4 Sherbrooke**\n- **CAMO 0-10 Cornwall**\n\nThe semi-finals and the final are yet to come!\n\n### Don't miss any of the action!\n\nTo get all the details about the games, participating teams, and live rankings, check out the official tournament schedule:\n\n[Schedule Link](https://docs.google.com/spreadsheets/d/1xhwARu0RJzODM13oIlTYRmy52nGoWmCt/edit?usp=drivesdk&ouid=112734382006949623750&rtpof=true&sd=true)\n\nAnd to stay connected, follow the latest news, and share your excitement, join the event on Facebook:\n\n[Facebook Page Link](https://facebook.com/events/s/tournoi-estival-de-montreal-20/1056767486301457/)\n\n### Follow the competition!\n\nThe action is happening behind closed doors, but you can follow the live results and support your favorite teams through our social media channels and the schedule link.",
-        "excerpt": "Kickoff of the Montreal Underwater Hockey Summer Torneo at Parc Jean-Drapeau. Schedule and ranking match results.",
+        "title": "Torneo de Verano de Montreal: ¡Es hoy!",
+        "content": "Aficionados a los deportes poco convencionales y las emociones fuertes, ¡preparen sus trajes de baño! El tan esperado Torneo de Verano de Hockey Subacuático de Montreal se celebra **hoy mismo**. La competencia es intensa y el espectáculo, inolvidable.\n\n### Una jornada de competencia intensa\n\nDesde las **12:30**, los equipos se enfrentan en las profundidades de la magnífica **piscina del parque Jean-Drapeau**. Ya seas un jugador experimentado o simplemente tengas curiosidad por descubrir este fascinante deporte, el torneo promete momentos de pura adrenalina hasta la gran final a las **18:45**.\n\nEl hockey subacuático es un deporte completo que combina natación, apnea y estrategia de equipo. Es una oportunidad única de ver a los atletas superar sus límites en un entorno extraordinario.\n\n### Resultados de los partidos de clasificación\n\nUna competencia exigente para CAMO. Estos son los resultados de los partidos de clasificación:\n\n- **CAMO 4-3 Gatineau/Ottawa**\n- **CAMO 3-4 Sherbrooke**\n- **CAMO 0-10 Cornwall**\n\n¡Las semifinales y la final están por comenzar!\n\n### ¡No te pierdas nada de la acción!\n\nPara conocer todos los detalles de los partidos, los equipos participantes y las clasificaciones en vivo, consulta el horario oficial del torneo:\n\n[Enlace al horario](https://docs.google.com/spreadsheets/d/1xhwARu0RJzODM13oIlTYRmy52nGoWmCt/edit?usp=drivesdk&ouid=112734382006949623750&rtpof=true&sd=true)\n\nY para mantenerte conectado, seguir las últimas noticias y compartir tu entusiasmo, únete al evento en Facebook:\n\n[Enlace a la página de Facebook](https://facebook.com/events/s/tournoi-estival-de-montreal-20/1056767486301457/)\n\n### ¡Sigue la competencia!\n\nLa acción se desarrolla a puerta cerrada, pero puedes seguir los resultados en vivo y apoyar a tus equipos favoritos a través de nuestras redes sociales y el enlace del horario.",
+        "excerpt": "Inicio del Torneo de Verano de Hockey Subacuático de Montreal en el parque Jean-Drapeau. Horario y resultados de los partidos de clasificación.",
         "content_md": "blog/posts/tournoi-estival-2025.es.md"
       }
     },
@@ -430,9 +440,9 @@
       },
       "url": "/blog/nationaux-hsa-2025.html",
       "es": {
-        "title": "2025 Canadian Underwater Hockey Nationals: Full Recap and Silver Medal for CAMO",
+        "title": "Campeonato Canadiense de Hockey Subacuático 2025: Resumen completo y medalla de plata para CAMO",
         "content_md": "blog/posts/nationaux-hsa-2025.es.md",
-        "excerpt": "Complete recap of the 2025 Canadian Underwater Hockey Championships and CAMO's remarkable run to the silver medal."
+        "excerpt": "Resumen completo del Campeonato Canadiense de Hockey Subacuático 2025 y el notable recorrido de CAMO hacia la medalla de plata."
       }
     }
   ]

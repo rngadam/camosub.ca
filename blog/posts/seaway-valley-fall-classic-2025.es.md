@@ -1,7 +1,7 @@
-Congratulations to the CAMO club for winning the gold medal at the 14th annual Seaway Valley Fall Classic underwater hockey tournament, which took place at the Cornwall Aquatic Centre on September 20, 2025.
-The team triumphed by accumulating the most points, which allowed them to win the gold medals and have their name engraved on the Ron MacDonald Cup.
-Thank you to the Cornwall club for organizing this event and for dividing its players into two teams to provide exciting competition. The Cornwall club was founded in 1969 by Ron MacDonald, and it plays competitively all over the world.
-The CAMO team is composed of:
+Felicitaciones al club CAMO por ganar la medalla de oro en la 14.ª edición anual del torneo de hockey subacuático Seaway Valley Fall Classic, que se llevó a cabo en el Centro Acuático de Cornwall el 20 de septiembre de 2025.
+El equipo triunfó al acumular la mayor cantidad de puntos, lo que le permitió ganar las medallas de oro y grabar su nombre en la Copa Ron MacDonald.
+Gracias al club de Cornwall por organizar este evento y por dividir a sus jugadores en dos equipos para ofrecer una competencia emocionante. El club de Cornwall fue fundado en 1969 por Ron MacDonald y compite a nivel internacional en todo el mundo.
+El equipo CAMO está conformado por:
  * Antoine Andrade
  * David Gagné
  * Guillaume Lacerte
@@ -11,17 +11,17 @@ The CAMO team is composed of:
  * Richard Andrade
  * Robin Duquette
  * Yvonnick Le Clainche
-CAMO team's match results
- * 9:00 AM: Nautilus 3 - 3 CAMO (Draw)
- * 11:30 AM: Go Fish 1 - 3 CAMO (Win)
- * 1:30 PM: Trash Kits 2 - 7 CAMO (Win)
- * 3:30 PM: CAMO 2 - 0 Raccoon Jerkey (Win)
- * 4:30 PM: CAMO 4 - 3 Deep Divers (Win)
+Resultados de los partidos del equipo CAMO
+ * 9:00: Nautilus 3 - 3 CAMO (Empate)
+ * 11:30: Go Fish 1 - 3 CAMO (Victoria)
+ * 13:30: Trash Kits 2 - 7 CAMO (Victoria)
+ * 15:30: CAMO 2 - 0 Raccoon Jerkey (Victoria)
+ * 16:30: CAMO 4 - 3 Deep Divers (Victoria)
 
 <figure>
   <picture>
     <source type="image/webp" srcset="https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-1920w.webp 1920w, https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-1280w.webp 1280w, https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-640w.webp 640w">
     <source type="image/jpeg" srcset="https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-1920w.jpg 1920w, https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-1280w.jpg 1280w, https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-640w.jpg 640w">
-    <img src="https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-640w.jpg" alt="A split image showcasing a victorious underwater hockey team. The top shows the team in the pool, wearing snorkeling gear. The bottom shows them celebrating their win with medals and a trophy." style="max-width:100%; height:auto;">
+    <img src="https://raw.githubusercontent.com/rngadam/assets/refs/heads/main/processed_media/images/underwaterhockeyteamvictorycelebrationjpg-640w.jpg" alt="Imagen dividida que muestra a un equipo victorioso de hockey subacuático. La parte superior muestra al equipo en la piscina con su equipo de snorkel y la inferior celebrando su victoria con medallas y un trofeo." style="max-width:100%; height:auto;">
   </picture>
 </figure>

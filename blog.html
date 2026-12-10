@@ -42,8 +42,8 @@ canonical: "https://camosub.ca/blog.html"
             <p class="mt-2 text-md md:text-lg italic text-blue-100 max-w-2xl mx-auto px-4">News, tournament results, and stories from our underwater sports teams</p>
         </div>
 <div class="lang-es" style="display:none;">
-            <h1 class="text-3xl md:text-4xl font-extrabold mt-3 tracking-tight">Club CAMO Blog</h1>
-            <p class="mt-2 text-md md:text-lg italic text-blue-100 max-w-2xl mx-auto px-4">News, tournament results, and stories from our underwater sports teams</p>
+            <h1 class="text-3xl md:text-4xl font-extrabold mt-3 tracking-tight">Blog del Club CAMO</h1>
+            <p class="mt-2 text-md md:text-lg italic text-blue-100 max-w-2xl mx-auto px-4">Noticias, resultados de torneos e historias de nuestros equipos de deportes subacuáticos</p>
         </div>
     </header>
 
@@ -86,7 +86,11 @@ canonical: "https://camosub.ca/blog.html"
         function copyLink(url) {
             const currentLang = document.documentElement.lang || localStorage.getItem('preferredLang') || 'fr';
             const fullUrl = url.startsWith('http') ? url : (window.location.origin + url);
-            const msg = currentLang === 'fr' ? 'Lien de l\'article copié dans le presse-papier !' : 'Article link copied to clipboard!';
+            const msg = currentLang === 'fr'
+                ? 'Lien de l\'article copié dans le presse-papier !'
+                : currentLang === 'es'
+                    ? '¡Enlace del artículo copiado al portapapeles!'
+                    : 'Article link copied to clipboard!';
             
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(fullUrl).then(() => {
@@ -109,7 +113,7 @@ canonical: "https://camosub.ca/blog.html"
                     <div class="bg-white text-gray-700 p-10 rounded-2xl text-center shadow-lg">
                         <p class="lang-fr text-lg">Aucun article de blogue pour le moment.</p>
                         <p class="lang-en text-lg" style="display:none;">No blog posts available at the moment.</p>
-<p class="lang-es text-lg" style="display:none;">No blog posts available at the moment.</p>
+<p class="lang-es text-lg" style="display:none;">No hay artículos de blog disponibles por el momento.</p>
                     </div>
                 `;
                 return;
@@ -122,19 +126,24 @@ canonical: "https://camosub.ca/blog.html"
                 const postUrl = post.url || `/blog/${post.id}.html`;
                 const frData = post.fr || {};
                 const enData = post.en || {};
+                const esData = post.es || {};
 
                 const titleFr = frData.title || 'Titre non disponible';
                 const titleEn = enData.title || titleFr;
+                const titleEs = esData.title || titleEn;
 
                 const excerptFr = frData.excerpt || frData.content || '';
                 const excerptEn = enData.excerpt || enData.content || excerptFr;
+                const excerptEs = esData.excerpt || esData.content || excerptEn;
 
                 let dateFormattedFr = post.timestamp;
                 let dateFormattedEn = post.timestamp;
+                let dateFormattedEs = post.timestamp;
                 try {
                     const d = new Date(post.timestamp);
                     dateFormattedFr = d.toLocaleDateString('fr-CA', { year: 'numeric', month: 'long', day: 'numeric' });
                     dateFormattedEn = d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
+                    dateFormattedEs = d.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' });
                 } catch (e) {}
 
                 const card = document.createElement('article');
@@ -156,6 +165,7 @@ canonical: "https://camosub.ca/blog.html"
                 // Tags HTML
                 let tagsHtmlFr = '';
                 let tagsHtmlEn = '';
+                let tagsHtmlEs = '';
                 if (post.tags && Array.isArray(post.tags) && post.tags.length > 0) {
                     const tagSpansFr = post.tags.map(tagId => {
                         const label = tagLabels[tagId] ? (tagLabels[tagId]['fr'] || tagLabels[tagId]['en'] || tagId) : tagId;
@@ -167,8 +177,14 @@ canonical: "https://camosub.ca/blog.html"
                         return `<span class="inline-block bg-blue-50 text-blue-700 text-xs font-semibold px-2.5 py-0.5 rounded-full border border-blue-100">${label}</span>`;
                     }).join(' ');
 
+                    const tagSpansEs = post.tags.map(tagId => {
+                        const label = tagLabels[tagId] ? (tagLabels[tagId]['es'] || tagLabels[tagId]['en'] || tagLabels[tagId]['fr'] || tagId) : tagId;
+                        return `<span class="inline-block bg-blue-50 text-blue-700 text-xs font-semibold px-2.5 py-0.5 rounded-full border border-blue-100">${label}</span>`;
+                    }).join(' ');
+
                     tagsHtmlFr = `<div class="flex flex-wrap gap-1.5 my-2">${tagSpansFr}</div>`;
                     tagsHtmlEn = `<div class="flex flex-wrap gap-1.5 my-2">${tagSpansEn}</div>`;
+                    tagsHtmlEs = `<div class="flex flex-wrap gap-1.5 my-2">${tagSpansEs}</div>`;
                 }
 
                 card.innerHTML = `
@@ -180,24 +196,24 @@ canonical: "https://camosub.ca/blog.html"
                                 <i class="fa fa-calendar-o mr-1.5 text-blue-500"></i>
                                 <time datetime="${post.timestamp}" class="lang-fr">${dateFormattedFr}</time>
                                 <time datetime="${post.timestamp}" class="lang-en" style="display:none;">${dateFormattedEn}</time>
-<time datetime="${post.timestamp}" class="lang-es" style="display:none;">${dateFormattedEn}</time>
+                                <time datetime="${post.timestamp}" class="lang-es" style="display:none;">${dateFormattedEs}</time>
                             </div>
 
                             <div class="lang-fr">${tagsHtmlFr}</div>
                             <div class="lang-en" style="display:none;">${tagsHtmlEn}</div>
-<div class="lang-es" style="display:none;">${tagsHtmlEn}</div>
+                            <div class="lang-es" style="display:none;">${tagsHtmlEs}</div>
 
                             <!-- Titles -->
                             <h2 class="text-xl md:text-2xl font-bold text-gray-900 mt-2 mb-3 leading-snug group-hover:text-blue-700 transition-colors">
                                 <a href="${postUrl}" class="lang-fr block">${titleFr}</a>
                                 <a href="${postUrl}" class="lang-en block" style="display:none;">${titleEn}</a>
-<a href="${postUrl}" class="lang-es block" style="display:none;">${titleEn}</a>
+                                <a href="${postUrl}" class="lang-es block" style="display:none;">${titleEs}</a>
                             </h2>
 
                             <!-- Excerpts -->
                             <p class="lang-fr text-gray-600 text-base leading-relaxed mb-6">${excerptFr}</p>
                             <p class="lang-en text-gray-600 text-base leading-relaxed mb-6" style="display:none;">${excerptEn}</p>
-<p class="lang-es text-gray-600 text-base leading-relaxed mb-6" style="display:none;">${excerptEn}</p>
+                            <p class="lang-es text-gray-600 text-base leading-relaxed mb-6" style="display:none;">${excerptEs}</p>
                         </div>
 
                         <!-- Card Footer Action Buttons -->
@@ -205,15 +221,15 @@ canonical: "https://camosub.ca/blog.html"
                             <a href="${postUrl}" class="inline-flex items-center gap-2 font-bold text-sm text-blue-600 hover:text-blue-800 transition-colors group-hover:translate-x-1 duration-200">
                                 <span class="lang-fr">Lire l'article complet</span>
                                 <span class="lang-en" style="display:none;">Read full article</span>
-<span class="lang-es" style="display:none;">Read full article</span>
+                                <span class="lang-es" style="display:none;">Leer el artículo completo</span>
                                 <i class="fa fa-arrow-right text-xs"></i>
                             </a>
 
-                            <button type="button" class="share-btn inline-flex items-center gap-1.5 text-xs font-semibold text-gray-500 hover:text-blue-700 bg-gray-50 hover:bg-blue-50 px-3 py-1.5 rounded-full transition-colors cursor-pointer border border-gray-200 hover:border-blue-200" title="Partager / Share" onclick="copyLink('${postUrl}')">
+                            <button type="button" class="share-btn inline-flex items-center gap-1.5 text-xs font-semibold text-gray-500 hover:text-blue-700 bg-gray-50 hover:bg-blue-50 px-3 py-1.5 rounded-full transition-colors cursor-pointer border border-gray-200 hover:border-blue-200" title="Partager / Share / Compartir" onclick="copyLink('${postUrl}')">
                                 <i class="fa fa-share-alt"></i>
                                 <span class="lang-fr">Partager</span>
                                 <span class="lang-en" style="display:none;">Share</span>
-<span class="lang-es" style="display:none;">Share</span>
+                                <span class="lang-es" style="display:none;">Compartir</span>
                             </button>
                         </div>
                     </div>
@@ -231,12 +247,23 @@ canonical: "https://camosub.ca/blog.html"
         }
 
         function syncLanguageVisibility(lang) {
-            const isFr = lang === 'fr';
-            document.querySelectorAll('.lang-fr').forEach(el => {
-                el.style.display = isFr ? (el.tagName === 'SPAN' || el.classList.contains('inline-block') ? 'inline-block' : 'block') : 'none';
-            });
-            document.querySelectorAll('.lang-en').forEach(el => {
-                el.style.display = !isFr ? (el.tagName === 'SPAN' || el.classList.contains('inline-block') ? 'inline-block' : 'block') : 'none';
+            const supportedLangs = ['fr', 'en', 'es'];
+            if (!supportedLangs.includes(lang)) lang = 'fr';
+            supportedLangs.forEach(l => {
+                const isCurrent = l === lang;
+                document.querySelectorAll(`.lang-${l}`).forEach(el => {
+                    if (isCurrent) {
+                        if (el.classList.contains('flex')) {
+                            el.style.display = 'flex';
+                        } else if (el.tagName === 'SPAN' || el.classList.contains('inline-block')) {
+                            el.style.display = 'inline-block';
+                        } else {
+                            el.style.display = 'block';
+                        }
+                    } else {
+                        el.style.display = 'none';
+                    }
+                });
             });
         }
 

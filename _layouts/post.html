@@ -12,22 +12,27 @@ layout: default
                 <a href="{{ '/blog.html' | relative_url }}" class="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-800 transition-colors">
                     <span class="lang-fr">&larr; Tous les articles</span>
                     <span class="lang-en" style="display:none;">&larr; All blog posts</span>
+                    <span class="lang-es" style="display:none;">&larr; Todos los artículos</span>
                 </a>
                 
                 <!-- Share button -->
-                <button type="button" id="share-standalone-btn" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-full transition-colors cursor-pointer border border-blue-100" title="Copier le lien direct / Copy direct link">
+                <button type="button" id="share-standalone-btn" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-full transition-colors cursor-pointer border border-blue-100" title="Copier le lien direct / Copy direct link / Copiar enlace directo">
                     <i class="fa fa-share-alt"></i>
                     <span class="lang-fr">Partager</span>
                     <span class="lang-en" style="display:none;">Share</span>
+                    <span class="lang-es" style="display:none;">Compartir</span>
                 </button>
             </div>
 
-            <!-- Title FR & EN -->
+            <!-- Title FR, EN & ES -->
             <div class="lang-fr">
                 <h1 class="text-3xl md:text-4xl font-extrabold text-blue-950 mb-3 tracking-tight">{{ page.title_fr | default: page.title }}</h1>
             </div>
             <div class="lang-en" style="display:none;">
                 <h1 class="text-3xl md:text-4xl font-extrabold text-blue-950 mb-3 tracking-tight">{{ page.title_en | default: page.title }}</h1>
+            </div>
+            <div class="lang-es" style="display:none;">
+                <h1 class="text-3xl md:text-4xl font-extrabold text-blue-950 mb-3 tracking-tight">{{ page.title_es | default: page.title_en | default: page.title }}</h1>
             </div>
 
             <!-- Meta: Date & Categories/Tags -->
@@ -65,10 +70,12 @@ layout: default
             <a href="{{ '/blog.html' | relative_url }}" class="inline-flex items-center text-base font-semibold text-blue-600 hover:text-blue-800 transition-colors">
                 <span class="lang-fr">&larr; Retour au blogue</span>
                 <span class="lang-en" style="display:none;">&larr; Back to blog</span>
+                <span class="lang-es" style="display:none;">&larr; Volver al blog</span>
             </a>
             <a href="{{ '/index.html' | relative_url }}" class="inline-flex items-center text-sm text-gray-500 hover:text-gray-700 transition-colors">
                 <span class="lang-fr">Accueil du Club CAMO</span>
                 <span class="lang-en" style="display:none;">CAMO Club Home</span>
+                <span class="lang-es" style="display:none;">Inicio del Club CAMO</span>
             </a>
         </footer>
     </div>
@@ -87,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const url = window.location.href;
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(url).then(() => {
-                    showToast(currentLang === 'fr' ? 'Lien de l\'article copié !' : 'Article link copied!');
+                    showToast(currentLang === 'fr' ? 'Lien de l\'article copié !' : currentLang === 'es' ? '¡Enlace del artículo copiado!' : 'Article link copied!');
                 }).catch(() => {
                     showToast(url);
                 });

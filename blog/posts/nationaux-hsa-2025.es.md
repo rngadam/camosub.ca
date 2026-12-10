@@ -1,88 +1,88 @@
-From June 13 to 15, 2025, the CAMO team took part in the Canadian Underwater Hockey Championship (2025 UWH Nationals) in Gatineau, a premier national event organized by [GO-HSA](http://go-hsa.ca) (Gatineau-Ottawa Underwater Hockey) at the Centre sportif de Gatineau.
+Del 13 al 15 de junio de 2025, el equipo de CAMO participó en el Campeonato Canadiense de Hockey Subacuático (Nacionales HSA 2025) en Gatineau, un evento de alcance nacional organizado por el club [GO-HSA](http://go-hsa.ca) (Gatineau-Ottawa Hockey SubAquatique) en el Centre sportif de Gatineau.
 
-Find all official match schedules and tournament details on the [tournament portal](https://uwhportal.com/events/ca-2025-canadian-underwater-hockey-nationals?table-view=schedule).
-
----
-
-### Day 1: Preliminary Round (June 13)
-
-An intense, adrenaline-fueled opening day to kick off the championship:
-
-* **Game #1: CAMO 6 - 1 Vert Huard (Sherbrooke)**
-  A dominant start with a 2-1 lead at halftime. Star player Joseph was able to join the team in the second period following a minor road delay.
-* **Game #2: CAMO 2 - 2 Deimos (Exhibition)**
-  A hard-fought contest against a strong American squad featuring U.S. National Team prospects. Highlight: a penalty shot was brilliantly stopped by Joseph.
-* **Game #3: CAMO 10 - 0 GTA Raccoons (Toronto)**
-  A resounding shutout win backed by a suffocating defense against Toronto's rising talent. Despite a slower start and a warning to captain Philippe, CAMO shifted into high gear.
-* **Game #4: CAMO 4 - 0 Raies de Rimouski**
-  Following a long 7-hour break, CAMO dove back in at 8:00 PM for an aggressive matchup. A stray puck hit Richard's mask with no injury, and CAMO sealed its second consecutive shutout.
+Encuentra todos los detalles y resultados oficiales en el [portal del torneo](https://uwhportal.com/events/ca-2025-canadian-underwater-hockey-nationals?table-view=schedule).
 
 ---
 
-### Day 2: Ranking Matches (June 14)
+### Día 1: Ronda preliminar (13 de junio)
 
-Day two set the stage for seeding heading into the playoffs:
+Una primera jornada intensa y llena de emociones para iniciar el campeonato:
 
-* **Game #5: CAMO 2 - 1 Nova (Vancouver)**
-  A gritty win despite multiple penalties, with Nova scoring their sole goal while two CAMO players were serving time in the sin bin.
-* **Game #6: CAMO 1 - 0 Quebec Club (8:30 AM)**
-  Up against a stout Quebec lineup, an early first-half goal and unyielding defensive wall locked up the victory and guaranteed a top-four seed.
-* **Game #7: CAMO 3 - 2 Quebec Club (5:15 PM)**
-  A second, high-stakes duel against Quebec, decisive in qualifying for the gold medal round. CAMO pulled through with a thrilling 3-2 win.
+* **Partido #1: CAMO 6 - 1 Vert Huard (Sherbrooke)**  
+  Un comienzo convincente con una ventaja de 2-1 al descanso. Nuestro jugador estrella Joseph pudo incorporarse al equipo en el segundo tiempo tras un pequeño contratiempo en la carretera.
+* **Partido #2: CAMO 2 - 2 Deimos (Exhibición)**  
+  Un duelo muy reñido contra un sólido equipo estadounidense compuesto por aspirantes a la selección nacional de Estados Unidos. Momento destacado: Joseph detuvo brillantemente un tiro penal rival.
+* **Partido #3: CAMO 10 - 0 GTA Raccoons (Toronto)**  
+  Victoria contundente con portería imbatida gracias a una defensa hermética frente a la prometedora nueva generación de Toronto. A pesar de un inicio algo lento y una advertencia al capitán Philippe, el equipo encontró rápidamente su ritmo.
+* **Partido #4: CAMO 4 - 0 Raies de Rimouski**  
+  Tras una larga pausa de 7 horas, CAMO regresó al agua a las 20:00 para un duelo intenso. Un disco golpeó la máscara de Richard sin causar lesiones, y el conjunto de Montreal cerró su cuarto partido con otra portería a cero.
 
 ---
 
-### Day 3: Playoff Bracket & Championship Final (June 15)
+### Día 2: Partidos de clasificación (14 de junio)
 
-#### Semi-Final: CAMO 6 - 2 Nautilus (Cornwall)
+La segunda jornada definió las posiciones rumbo a las rondas eliminatorias:
 
-Nautilus stunned CAMO by striking first within the first two minutes, which woke the team right up. CAMO answered back with urgency to lead 2-1 at the break, then poured on goals 3, 4, and 5 in the second half. Despite a late push from Cornwall, CAMO closed out a 6-2 win with 90 seconds remaining. Phil shone with a hat trick (3 goals).
+* **Partido #5: CAMO 2 - 1 Nova (Vancouver)**  
+  Una victoria muy luchada en la adversidad, ya que el rival anotó su único gol en superioridad numérica mientras dos jugadores de CAMO cumplían sanción.
+* **Partido #6: CAMO 1 - 0 Club de Québec (08:30)**  
+  Frente a un sólido equipo de Quebec, un gol en el primer tiempo y una defensa inquebrantable bastaron para imponerse y asegurar un lugar entre los cuatro mejores.
+* **Partido #7: CAMO 3 - 2 Club de Québec (17:15)**  
+  Un segundo duelo de alta tensión contra Quebec, decisivo para clasificar a la final y definir el color de la medalla. CAMO se impuso 3-2 tras una intensa batalla.
+
+---
+
+### Día 3: Fase final y duelo por el título (15 de junio)
+
+#### Semifinal: CAMO 6 - 2 Nautilus (Cornwall)
+
+Nautilus sorprendió a CAMO abriendo el marcador en los primeros dos minutos, lo que despertó de inmediato a nuestro equipo. CAMO reaccionó con fuerza para irse 2-1 al descanso y luego anotó el 3.er, 4.º y 5.º gol en la segunda mitad. A pesar de un último intento de Cornwall, CAMO selló la victoria 6-2 a 90 segundos del final. Phil brilló con un triplete (3 goles).
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
   <figure>
-    <img src="/competitions/uwh-nationals-2025/match8/05-briefing.jpg" alt="Briefing before the semi-final" class="rounded-lg shadow max-w-full h-auto mx-auto">
-    <figcaption class="text-sm text-gray-500 text-center mt-2">CAMO team briefing before the semi-final.</figcaption>
+    <img src="/competitions/uwh-nationals-2025/match8/05-briefing.jpg" alt="Charla técnica antes de la semifinal" class="rounded-lg shadow max-w-full h-auto mx-auto">
+    <figcaption class="text-sm text-gray-500 text-center mt-2">Charla técnica del equipo CAMO antes de la semifinal.</figcaption>
   </figure>
   <figure>
-    <img src="/competitions/uwh-nationals-2025/match8/20-depart.png" alt="Opening swimoff against Nautilus" class="rounded-lg shadow max-w-full h-auto mx-auto">
-    <figcaption class="text-sm text-gray-500 text-center mt-2">Opening swimoff against Nautilus (Cornwall).</figcaption>
+    <img src="/competitions/uwh-nationals-2025/match8/20-depart.png" alt="Inicio de la semifinal contra Nautilus" class="rounded-lg shadow max-w-full h-auto mx-auto">
+    <figcaption class="text-sm text-gray-500 text-center mt-2">Inicio de la semifinal frente a Nautilus (Cornwall).</figcaption>
   </figure>
 </div>
 
-#### Grand Final for the Gold: CAMO 2 - 3 GTA (Sudden-Death Overtime)
+#### Gran Final por el Oro: CAMO 2 - 3 GTA (Tiempo extra / Muerte súbita)
 
-The grand championship final between GTA (Toronto) and CAMO (Montreal) delivered drama worthy of a world championship:
+La gran final entre GTA (Toronto) y CAMO (Montreal) ofreció un espectáculo de intensidad digno de un campeonato mundial:
 
-* **First Period:** CAMO drew first blood at the 8-minute mark. Despite penalties and timeouts on both sides, Toronto struck back to even the game 1-1 at halftime.
-* **Second Period:** GTA took a 2-1 lead with 4 minutes to play, but CAMO responded just 30 seconds later to deadlock the score at 2-2 and send the final into sudden-death overtime.
-* **Overtime:** Even with GTA suffering back-to-back penalties and defending short-handed (at 5 and then 4 players), Toronto capitalized on a fast break to net the golden goal.
+* **Primer tiempo:** CAMO abrió el marcador al minuto 8. Pese a las sanciones y tiempos muertos de ambos lados, Toronto empató para cerrar la primera mitad 1-1.
+* **Segundo tiempo:** GTA tomó la ventaja 2-1 con 4 minutos por jugar, pero CAMO respondió apenas 30 segundos después para empatar 2-2 y forzar la prórroga.
+* **Muerte súbita:** Aunque GTA acumuló sanciones y tuvo que defender en inferioridad numérica (con 5 y luego 4 jugadores), Toronto aprovechó un contraataque letal para anotar el gol decisivo en tiempo extra.
 
-CAMO proudly brought home the silver medal after an unforgettable championship showdown!
+¡CAMO regresó a casa con una magnífica medalla de plata tras disputar un partido inolvidable!
 
 <figure class="my-6">
-  <img src="/competitions/uwh-nationals-2025/match9/30-medaille.jpg" alt="CAMO team with the 2025 Nationals silver medal" class="rounded-lg shadow max-w-full h-auto mx-auto">
-  <figcaption class="text-sm text-gray-500 text-center mt-2">Team CAMO on the podium with their 2025 UWH Nationals silver medals.</figcaption>
+  <img src="/competitions/uwh-nationals-2025/match9/30-medaille.jpg" alt="Equipo CAMO con la medalla de plata de los Nacionales 2025" class="rounded-lg shadow max-w-full h-auto mx-auto">
+  <figcaption class="text-sm text-gray-500 text-center mt-2">El equipo CAMO en el podio con la medalla de plata de los Nacionales HSA 2025.</figcaption>
 </figure>
 
 ---
 
-### Acknowledgments & Closing Gala
+### Agradecimientos y Gala de clausura
 
-The CAMO Underwater Hockey club warmly thanks the organizers at [GO-HSA](http://go-hsa.ca) (Gatineau-Ottawa Underwater Hockey), especially Pierre Larose and his dedicated volunteer team, as well as the international referees who officiated throughout the tournament.
+El club CAMO Hockey Subacuático agradece calurosamente a los organizadores de [GO-HSA](http://go-hsa.ca) (Gatineau-Ottawa Hockey SubAquatique), en especial a Pierre Larose y a todo su equipo de voluntarios, así como al cuerpo arbitral internacional que ofició durante toda la competencia.
 
-GO-HSA set out to deliver a world-class experience, and it was a triumph across the board!
+El objetivo de GO-HSA era ofrecer una experiencia lo más cercana posible a un campeonato mundial, ¡y fue un éxito rotundo!
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
   <figure>
-    <img src="/competitions/uwh-nationals-2025/gala/deck.jpg" alt="Competition pool" class="rounded-lg shadow max-w-full h-auto mx-auto">
-    <figcaption class="text-sm text-gray-500 text-center mt-2">The competition pool at Centre sportif de Gatineau.</figcaption>
+    <img src="/competitions/uwh-nationals-2025/gala/deck.jpg" alt="Piscina de competencia" class="rounded-lg shadow max-w-full h-auto mx-auto">
+    <figcaption class="text-sm text-gray-500 text-center mt-2">La piscina de competencia en el Centre sportif de Gatineau.</figcaption>
   </figure>
   <figure>
-    <img src="/competitions/uwh-nationals-2025/gala/volontaires.jpg" alt="GO-HSA volunteers" class="rounded-lg shadow max-w-full h-auto mx-auto">
-    <figcaption class="text-sm text-gray-500 text-center mt-2">A huge thank you to the tireless volunteers.</figcaption>
+    <img src="/competitions/uwh-nationals-2025/gala/volontaires.jpg" alt="Voluntarios de GO-HSA" class="rounded-lg shadow max-w-full h-auto mx-auto">
+    <figcaption class="text-sm text-gray-500 text-center mt-2">Un enorme agradecimiento a los dedicados voluntarios.</figcaption>
   </figure>
   <figure>
-    <img src="/competitions/uwh-nationals-2025/gala/arbitres.jpg" alt="International referees" class="rounded-lg shadow max-w-full h-auto mx-auto">
-    <figcaption class="text-sm text-gray-500 text-center mt-2">The international referee team who kept matches fair and safe.</figcaption>
+    <img src="/competitions/uwh-nationals-2025/gala/arbitres.jpg" alt="Árbitros internacionales" class="rounded-lg shadow max-w-full h-auto mx-auto">
+    <figcaption class="text-sm text-gray-500 text-center mt-2">Los árbitros internacionales que velaron por el buen desarrollo de los partidos.</figcaption>
   </figure>
 </div>

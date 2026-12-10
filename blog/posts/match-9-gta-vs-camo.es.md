@@ -1,34 +1,30 @@
-# Match #9, Day 3: GTA vs CAMO - Gold Medal Final
+Este partido fue la final decisiva por la medalla de oro, convirtiéndose en un enfrentamiento de alto voltaje y gran intensidad.
 
-This match was the decisive final for the gold medal, making it a high-stakes confrontation with palpable intensity.
+### Momentos destacados del primer tiempo:
+ * **CAMO anota primero:** CAMO tomó la delantera rápidamente con un gol al minuto 8.
+ * **Juego intenso:** Ambos equipos mostraron un ataque sólido y una defensa tenaz, con constantes intercambios en zonas peligrosas.
+ * **Sanciones y goles de GTA:**
+   * Phil (GTA) recibió una sanción de 2 minutos, seguida de un tiempo muerto solicitado por Joseph para reorganizar su formación con 5 jugadores.
+   * Inmediatamente después, CAMO se vio bajo presión.
+   * Un gol de GTA fue anulado, pero otro fue validado.
+   * Antoine (GTA) recibió luego una sanción. GTA estuvo cerca de volver a anotar, pero una falta devolvió la ventaja a CAMO, permitiendo el regreso de Antoine al juego.
+ * **Cambios rápidos:** Ambos equipos realizaron relevos rápidos, señal de ajustes estratégicos constantes.
+ * **Faltas de GTA:** GTA comenzó a acumular faltas hacia el final del primer tiempo.
+ * **Fin del primer tiempo:** La primera mitad terminó empatada 1-1, reflejando el equilibrio de fuerzas entre ambos equipos. Los jugadores estaban completamente concentrados.
 
-**First Period Highlights:**
-*   CAMO Scores First: CAMO quickly took the lead with a goal in the 8th minute.
-*   Intense Play: Both teams demonstrated solid offense and tenacious defense, with constant exchanges in dangerous zones.
-*   Penalties and GTA Goals:
-    *   Phil (GTA) received a 2-minute penalty, followed by a timeout called by Joseph to reorganize their 5-player formation.
-    *   Immediately after, CAMO was put under pressure.
-    *   A GTA goal was disallowed, but another was accepted.
-    *   Antoine (GTA) then received a penalty. GTA nearly scored again, but a foul gave CAMO the advantage, allowing Antoine to return to play.
-*   Rapid Changes: Both teams made quick substitutions, signaling strategic adjustments.
-*   GTA Fouls: GTA began to accumulate fouls towards the end of the first period.
-*   End of First Period: The period concluded with a 1-1 score, demonstrating the balance of power between the two teams. Players were described as "hyperfocused."
+### Momentos destacados del segundo tiempo:
+ * **Sanción para GTA (VC):** GTA recibió otra sanción (VC) cuando restaban 12 minutos del periodo.
+ * **Ofensiva de CAMO:** CAMO lanzó de inmediato un fuerte ataque hacia la portería de GTA, pasando de 2 a 3 minutos en la zona peligrosa rival.
+ * **Presión sobre CAMO:** En los minutos siguientes el juego se trasladó a la zona peligrosa de CAMO. Pese a varias ventajas a favor de CAMO, no lograron concretar.
+ * **Gol de GTA:** GTA anotó un gol a 4 minutos del final.
+ * **CAMO empata:** CAMO respondió de inmediato, igualando el marcador a 3 minutos y 30 segundos del cierre.
+ * **Fin del segundo tiempo:** El segundo tiempo concluyó con empate 2-2.
 
-**Second Period Highlights:**
-*   Penalty for GTA (VC): GTA received another penalty (VC) with 12 minutes remaining in the period.
-*   CAMO's Offensive Push: CAMO immediately launched a strong attack towards GTA's goal, spending 2 to 3 minutes in GTA's danger zone.
-*   CAMO Pressure: The following minutes saw play unfold in CAMO's danger zone. Despite several advantages offered to CAMO, they failed to capitalize.
-*   GTA Goal: GTA scored a goal with 4 minutes remaining.
-*   CAMO Equalizes: CAMO responded immediately, tying the score with 3 minutes and 30 seconds remaining.
-*   End of Second Period: The second period ended with a 2-2 score.
-
-**Overtime (Sudden Death):**
-*   First Goal Wins: The match went into overtime with the sudden death rule, meaning the next goal would decide the winner.
-*   Penalty for Mike (GTA): Mike (GTA) received a penalty after 2 minutes of overtime.
-*   CAMO Advances with 5 Players: With GTA shorthanded, CAMO advanced with 5 players.
-*   GTA Loses Another Player: At 4 minutes 44 seconds into overtime, GTA lost another player, finding themselves in a significant numerical disadvantage.
-*   No Goal for GTA: There was no goal for GTA in the 8th minute.
-*   CAMO in GTA's Zone: In the 10th minute, CAMO was in GTA's zone but was "signaled" (likely a penalty or foul).
-*   GTA Wins and Gold Medal! Despite penalties and numerical disadvantages, GTA scored the winning goal, ending the match with a 3-2 score in sudden death. This secured the gold medal for GTA. CAMO, despite playing an incredibly tight and hard-fought match, finished with the silver medal, feeling a mix of pride for their performance and disappointment for coming so close to gold.
-
-*(This is a placeholder English translation for testing purposes.)*
+### Tiempo extra (Muerte súbita):
+ * **El primer gol gana:** El partido entró en tiempo extra bajo la regla de muerte súbita: el siguiente gol decidiría al campeón.
+ * **Sanción para Mike (GTA):** Mike (GTA) fue sancionado a los 2 minutos de la prórroga.
+ * **CAMO avanza con 5 jugadores:** Con GTA en inferioridad numérica, CAMO atacó con ventaja.
+ * **GTA pierde otro jugador:** A los 4 minutos y 44 segundos del tiempo extra, GTA perdió a otro jugador, quedando en clara desventaja numérica.
+ * **Sin gol de GTA:** No hubo gol de GTA al minuto 8.
+ * **CAMO en la zona de GTA:** Al minuto 10, CAMO estaba en la zona de GTA pero fue sancionado por una falta.
+ * **¡Victoria de GTA y medalla de oro!** A pesar de las sanciones y la inferioridad numérica, GTA anotó el gol de la victoria para cerrar el marcador 3-2 en muerte súbita y asegurar el oro. CAMO, tras disputar un encuentro sumamente reñido y aguerrido, se llevó la medalla de plata con una mezcla de orgullo por su desempeño y tristeza por haber estado tan cerca del oro.
