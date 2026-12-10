@@ -90,10 +90,60 @@
         "en": "Piscine",
         "fr": "Piscine",
         "es": "Piscine"
+      },
+      "cuga": {
+        "en": "CUGA",
+        "fr": "CUGA",
+        "es": "CUGA"
+      },
+      "equipe-canada": {
+        "en": "Team Canada",
+        "fr": "Équipe Canada",
+        "es": "Equipo Canadá"
+      },
+      "masters": {
+        "en": "Masters",
+        "fr": "Maîtres",
+        "es": "Máster"
+      },
+      "singapour-2027": {
+        "en": "Singapore 2027",
+        "fr": "Singapour 2027",
+        "es": "Singapur 2027"
       }
     }
   },
   "posts": [
+    {
+      "id": "equipes-canadiennes-masters-singapour-2027",
+      "url": "/blog/equipes-canadiennes-masters-singapour-2027.html",
+      "timestamp": "2026-12-07T20:00:00-05:00",
+      "image": "/competitions/cmas-masters-worlds-2027/camo-masters-canada-2027.jpg",
+      "tags": [
+        "competition",
+        "hockey-sous-marin",
+        "camo",
+        "cuga",
+        "equipe-canada",
+        "masters",
+        "singapour-2027"
+      ],
+      "fr": {
+        "title": "Trois athlètes de CAMO sélectionnés au sein des équipes canadiennes des maîtres pour Singapour 2027",
+        "excerpt": "L'Association canadienne des jeux subaquatiques (CUGA) a officiellement dévoilé, dans son infolettre des membres de décembre 2026, les alignements des équipes nationales canadiennes des maîtres qui représenteront le C...",
+        "content_md": "blog/posts/equipes-canadiennes-masters-singapour-2027.fr.md"
+      },
+      "en": {
+        "title": "Three CAMO Athletes Selected to Team Canada Masters for Singapore 2027",
+        "excerpt": "In its December 2026 Member Newsletter, the Canadian Underwater Games Association (CUGA) officially announced the Canadian Masters National Teams that will represent Canada at the 2027 CMAS Underwater Hockey World Mas...",
+        "content_md": "blog/posts/equipes-canadiennes-masters-singapour-2027.en.md"
+      },
+      "es": {
+        "title": "Tres atletas de CAMO seleccionados para las selecciones canadienses Máster rumbo a Singapur 2027",
+        "excerpt": "En su boletín para miembros de diciembre de 2026, la Asociación Canadiense de Juegos Subacuáticos (CUGA) anunció oficialmente las selecciones nacionales canadienses Máster que representarán a Canadá en el Campeonato M...",
+        "content_md": "blog/posts/equipes-canadiennes-masters-singapour-2027.es.md"
+      }
+    },
     {
       "id": "reouverture-piscine-joseph-charbonneau-2026",
       "url": "/blog/reouverture-piscine-joseph-charbonneau-2026.html",
