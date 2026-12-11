@@ -1,0 +1,74 @@
+{% assign lang = include.lang | default: "fr" %}
+{% assign sorted_posts = site.data.blog.posts | sort: "timestamp" | reverse %}
+{% assign latest_post = sorted_posts.first %}
+{% if latest_post %}
+{% assign post_lang = latest_post[lang] | default: latest_post.fr %}
+{% assign post_title = post_lang.title | default: latest_post.fr.title %}
+{% assign post_excerpt = post_lang.excerpt | default: latest_post.fr.excerpt %}
+{% assign fallback_url = "/blog/" | append: latest_post.id | append: ".html" %}
+{% assign post_url = latest_post.url | default: fallback_url | relative_url %}
+
+{% assign post_day = latest_post.timestamp | date: "%-d" %}
+{% assign post_month_num = latest_post.timestamp | date: "%-m" | plus: 0 %}
+{% assign post_year = latest_post.timestamp | date: "%Y" %}
+{% if lang == "fr" %}
+    {% assign months = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," %}
+    {% assign month_index = post_month_num | minus: 1 %}
+    {% if post_day == "1" %}{% assign day_display = "1er" %}{% else %}{% assign day_display = post_day %}{% endif %}
+    {% assign formatted_date = day_display | append: " " | append: months[month_index] | append: " " | append: post_year %}
+    {% assign badge_label = "Dernier article du blogue" %}
+    {% assign read_label = "Lire l'article" %}
+    {% assign all_posts_label = "Voir tous les articles" %}
+{% elsif lang == "es" %}
+    {% assign months = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}
+    {% assign month_index = post_month_num | minus: 1 %}
+    {% assign formatted_date = post_day | append: " de " | append: months[month_index] | append: " de " | append: post_year %}
+    {% assign badge_label = "Último artículo del blog" %}
+    {% assign read_label = "Leer el artículo" %}
+    {% assign all_posts_label = "Ver todos los artículos" %}
+{% else %}
+    {% assign formatted_date = latest_post.timestamp | date: "%B %-d, %Y" %}
+    {% assign badge_label = "Latest Blog Post" %}
+    {% assign read_label = "Read article" %}
+    {% assign all_posts_label = "View all posts" %}
+{% endif %}
+
+<section id="latest-blog-{{ lang }}" aria-labelledby="latest-blog-title-{{ lang }}" class="container mx-auto px-4 py-10 md:py-12">
+    <article class="max-w-5xl mx-auto bg-white text-gray-800 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 overflow-hidden border border-blue-200/40 flex flex-col md:flex-row group">
+        {% if latest_post.image %}
+        <div class="md:w-5/12 bg-gray-100 overflow-hidden relative min-h-[220px]">
+            <a href="{{ post_url }}" class="block w-full h-full" aria-label="{{ post_title | escape }}">
+                <img src="{{ latest_post.image | relative_url }}" alt="{{ post_title | escape }}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </a>
+        </div>
+        {% endif %}
+        <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+            <div>
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span class="inline-flex items-center gap-1.5 bg-blue-100 text-blue-900 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        <i class="fa fa-newspaper-o" aria-hidden="true"></i> {{ badge_label }}
+                    </span>
+                    <span class="inline-flex items-center text-xs font-medium text-gray-500">
+                        <i class="fa fa-calendar-o mr-1.5 text-blue-500" aria-hidden="true"></i>
+                        <time datetime="{{ latest_post.timestamp }}">{{ formatted_date }}</time>
+                    </span>
+                </div>
+                <h2 id="latest-blog-title-{{ lang }}" class="text-xl md:text-2xl font-extrabold text-blue-950 mb-3 leading-snug">
+                    <a href="{{ post_url }}" class="hover:text-blue-600 transition-colors">{{ post_title }}</a>
+                </h2>
+                {% if post_excerpt and post_excerpt != "" %}
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-5">{{ post_excerpt }}</p>
+                {% endif %}
+            </div>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="{{ post_url }}" class="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white font-bold px-5 py-2.5 rounded-full text-sm shadow hover:shadow-md transition-all">
+                    {{ read_label }} <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="{{ '/blog.html' | relative_url }}?lang={{ lang }}" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:text-blue-900 transition-colors">
+                    {{ all_posts_label }} <span aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </article>
+</section>
+{% endif %}
