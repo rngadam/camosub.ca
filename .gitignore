@@ -3,3 +3,4 @@ _site/
 .sass-cache/
 .venv/
 .DS_Store
+local-media/

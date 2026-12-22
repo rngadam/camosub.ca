@@ -5,7 +5,7 @@ de CAMO Subaquatique (https://www.youtube.com/@camosub) à partir du
 matériel multimédia présent dans le dépôt.
 
 Sortie :
-  images/logos/youtube/youtube-intro.mp4  (1920x1080, 30 fps, H.264 + AAC)
+  local-media/youtube-intro.mp4  (1920x1080, 30 fps, H.264 + AAC)
 
 Usage :
   .venv/bin/python3 scripts/generate_youtube_intro.py
@@ -24,9 +24,9 @@ import wave
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-OUT_DIR = ROOT_DIR / "images" / "logos" / "youtube"
+OUT_DIR = ROOT_DIR / "local-media"
 OUT_MP4 = OUT_DIR / "youtube-intro.mp4"
-PROFILE_SVG = OUT_DIR / "youtube-profile.svg"
+PROFILE_SVG = ROOT_DIR / "images" / "logos" / "youtube" / "youtube-profile.svg"
 SOURCE_SVG = ROOT_DIR / "images" / "logos" / "camo-subaquatique.svg"
 
 WIDTH = 1920
