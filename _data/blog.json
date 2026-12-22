@@ -125,6 +125,35 @@
   },
   "posts": [
     {
+      "id": "entrevue-martin-tanguay-singapour-2027",
+      "url": "/blog/entrevue-martin-tanguay-singapour-2027.html",
+      "timestamp": "2026-12-22T17:30:00-04:00",
+      "image": "/competitions/cmas-masters-worlds-2027/entrevue-martin-tanguay/martin-tanguay-piscine.jpg",
+      "tags": [
+        "camo",
+        "hockey-sous-marin",
+        "masters",
+        "singapour-2027",
+        "equipe-canada",
+        "video"
+      ],
+      "fr": {
+        "title": "De la partie profonde à Singapour 2027 : le parcours stratégique de Martin Tanguay (CAMO Subaquatique)",
+        "excerpt": "À l'approche de ses 50 ans, Martin Tanguay (CAMO Subaquatique) se prépare pour son 8e championnat du monde de hockey subaquatique à Singapour 2027. Entrevue sur son parcours, sa vision tactique et sa préparation.",
+        "content_md": "blog/posts/entrevue-martin-tanguay-singapour-2027.fr.md"
+      },
+      "en": {
+        "title": "From the Deep End to Singapore 2027: The Strategic Journey of Martin Tanguay (CAMO Subaquatique)",
+        "excerpt": "Approaching his 50th birthday, Martin Tanguay (CAMO Subaquatique) is preparing for his 8th Underwater Hockey World Championship in Singapore 2027. Interview on his journey, tactical vision, and training.",
+        "content_md": "blog/posts/entrevue-martin-tanguay-singapour-2027.en.md"
+      },
+      "es": {
+        "title": "De la zona profunda a Singapur 2027: el recorrido estratégico de Martin Tanguay (CAMO Subaquatique)",
+        "excerpt": "Cerca de cumplir 50 años, Martin Tanguay (CAMO Subaquatique) se prepara para su 8.º Campeonato Mundial de hockey subacuático en Singapur 2027. Entrevista sobre su recorrido, visión táctica y preparación.",
+        "content_md": "blog/posts/entrevue-martin-tanguay-singapour-2027.es.md"
+      }
+    },
+    {
       "id": "equipes-canadiennes-masters-singapour-2027",
       "url": "/blog/equipes-canadiennes-masters-singapour-2027.html",
       "timestamp": "2026-12-07T20:00:00-05:00",
